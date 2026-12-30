@@ -1,0 +1,87 @@
+# Healthy Rice Leaf — Normal Class Documentation
+
+## 1. Class Identification
+
+| Detail | Information |
+|---|---|
+| Class name | Normal |
+| Common name | Healthy Rice Leaf |
+| Crop | Rice (Paddy) |
+| Class category | Healthy / Non-diseased class |
+| Disease name | Not applicable |
+
+## 2. Description
+
+The Normal class represents rice leaves that do not show visible symptoms of the diseases included in the dataset.
+
+These images are used as healthy reference samples for comparison with diseased rice leaves.
+
+## 3. Visual Characteristics
+
+Healthy rice leaves generally show the following characteristics:
+
+1. Green leaf colour without obvious disease-related discoloration.
+2. No clearly visible disease lesions or spots.
+3. No obvious abnormal leaf twisting or drying associated with the disease classes in the dataset.
+4. Normal leaf structure and appearance.
+
+The exact appearance of healthy leaves may vary depending on the rice variety, plant age, and growing conditions.
+
+## 4. Disease Symptoms
+
+The Normal class is not associated with a particular disease.
+
+Therefore, disease-specific symptoms such as leaf lesions, disease-related spots, abnormal drying, or other visible disease symptoms are not expected in correctly labelled Normal images.
+
+## 5. Disease Development
+
+Not applicable.
+
+The Normal class does not represent a disease-causing organism or disease development process.
+
+## 6. Prevention and Management
+
+No disease-specific treatment is required for a correctly identified healthy rice leaf.
+
+General crop care should follow appropriate agricultural practices.
+
+## 7. Fertilizer Recommendations
+
+The Normal class does not have a specific fertilizer recommendation.
+
+Fertilizer requirements depend on soil fertility, crop growth stage, rice variety, and local agricultural recommendations.
+
+No fertilizer dosage should be assigned to the Normal class as a disease treatment.
+
+## 8. Pesticide and Fungicide Recommendations
+
+No disease-specific pesticide or fungicide is recommended for the Normal class.
+
+Pesticides should not be applied merely because a rice leaf belongs to the Normal class.
+
+## 9. Role in the AI Dataset
+
+The Normal class is used as a reference class for identifying rice leaves without visible symptoms of the target diseases.
+
+It helps the AI model distinguish between healthy-looking rice leaves and leaves showing disease symptoms.
+
+Example:
+
+- A green rice leaf without visible disease symptoms may be labelled Normal.
+- A rice leaf showing characteristic disease lesions may belong to a specific disease class rather than Normal.
+
+## 10. Research Summary
+
+The Normal class represents rice leaves without visible symptoms of the target diseases included in the dataset. It serves as the healthy reference class for rice disease classification.
+
+The class is not associated with a particular disease, pathogen, fertilizer treatment, or pesticide recommendation.
+
+Correct labelling of Normal images is important for training and evaluating the rice disease classification model.
+
+## 11. Reference
+
+Source: Paddy Doctor dataset used in the research project.
+
+Class name: Normal.
+
+Note: This documentation describes the Normal class in the dataset. It does not establish that every visually healthy leaf is completely free from disease.

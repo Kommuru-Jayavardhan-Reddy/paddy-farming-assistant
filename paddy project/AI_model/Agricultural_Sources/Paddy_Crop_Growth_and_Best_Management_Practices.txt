@@ -1,0 +1,42 @@
+# Paddy (Rice) Crop Growth and Good Agricultural Practices (GAP)
+
+## Document Information
+- **Document Title**: Good Agricultural Practices for Maximizing Paddy Crop Growth, Vigour, and Yield Potential
+- **Authoritative Source**: International Rice Research Institute (IRRI) & ICAR - Indian Institute of Rice Research (ICAR-IIRR)
+- **Source Reference**: http://www.knowledgebank.irri.org/step-by-step-production & https://www.icar-iirr.org/
+- **Institutional Authority**: IRRI Crop & Environmental Sciences Division & ICAR-IIRR
+- **Crop**: Lowland Rice / Paddy (*Oryza sativa*)
+
+---
+
+## 1. Key Agronomic Factors for Optimal Paddy Crop Growth
+
+To achieve vigorous crop growth, maximize tillering, and obtain high yields in paddy cultivation, farmers should implement the following integrated management practices:
+
+### A. Certified Quality Seed Selection and Seed Treatment
+- Select high-germination (>85%), certified, healthy pure seeds of recommended high-yielding or hybrid rice varieties suited to local soil and water availability.
+- **Seed Treatment**: Treat seeds before nursery sowing with recommended fungicides (e.g., Carbendazim or Thiram at 2 g/kg seed) or soak in hot water (53°C–54°C for 10–12 minutes) to eradicate seed-borne bacterial and fungal pathogens.
+
+### B. Nursery Management and Seedling Age
+- Maintain a raised nursery seedbed with optimal drainage.
+- **Optimal Transplanting Age**: Transplant seedlings when they are **18 to 22 days old** (at the 4-leaf stage).
+- Transplanting overaged seedlings (>30 days old) severely shocks the plant, reduces effective tillering duration, delays panicle emergence, and reduces grain yield.
+
+### C. Land Preparation and Puddling
+- Plow the field 2–3 times followed by thorough puddling and leveling.
+- Good leveling ensures uniform water depth across the entire plot, preventing localized weed emergence and fertilizer pooling.
+
+### D. Planting Density and Spacing
+- Maintain standard hill spacing of **20 cm x 15 cm** (for medium/long duration varieties) or **15 cm x 15 cm** (for short duration varieties).
+- Plant **2 to 3 healthy seedlings per hill** at a shallow depth of **2 cm to 3 cm**. Deep planting (>4 cm) suffocates basal nodes and inhibits vigorous tiller emergence.
+
+### E. Integrated Nutrient and Organic Management
+- Incorporate organic matter (5–10 tons/ha of Farm Yard Manure or *Sesbania* green manure) during land preparation.
+- Implement balanced N-P-K fertilization according to growth stages: Basal (P + K + 1/3 N), Active Tillering (1/3 N), and Panicle Initiation (1/3 N + remaining K).
+
+### F. Timely Weed Control
+- The critical period of crop-weed competition in paddy is the first **15 to 35 days after transplanting**.
+- Use cono-weeders or rotary weeders at 15 and 30 DAT to aerate the soil and incorporate weeds, or apply recommended pre-emergence herbicides within 3–5 days of transplanting followed by hand weeding.
+
+### G. Routine Field Scouting
+- Inspect field bunds and crop canopies at least twice a week for early detection of stem borer dead hearts, leaf blast spots, or sap-sucking brown planthoppers before infestations reach economic injury levels.

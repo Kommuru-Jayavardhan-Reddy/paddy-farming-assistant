@@ -1,0 +1,46 @@
+# Paddy (Rice) Nitrogen and Essential Nutrient Deficiency Diagnosis and Management
+
+## Document Information
+- **Document Title**: Diagnostic Guide for Rice Nutrient Disorders: Symptoms, Identification, and Corrective Measures for Nitrogen Deficiency
+- **Authoritative Source**: IRRI Rice Knowledge Bank (IRRI RKB) & ICAR - Indian Institute of Rice Research (ICAR-IIRR)
+- **Source Reference**: http://www.knowledgebank.irri.org/nutrient-management/deficiency-symptoms
+- **Institutional Authority**: IRRI Nutrient Management Expert Panel & ICAR-IIRR Agronomy Division
+- **Crop**: Rice / Paddy (*Oryza sativa*)
+
+---
+
+## 1. Nitrogen (N) Deficiency: Identification and Symptoms
+Nitrogen is the most critical macro-nutrient required for vegetative growth, chlorophyll synthesis, and protein formation in rice.
+
+### Visual Symptoms:
+1. **Yellowing of Older Leaves**:
+   - Because nitrogen is mobile within the rice plant, the plant translocates nitrogen from older leaves to support young developing leaves.
+   - Therefore, symptoms appear first on the **oldest lower leaves**, which become uniformly pale green to yellowish-orange.
+   - Yellowing begins at the leaf tip and progresses backward along the midrib toward the base of the leaf blade.
+   - In severe cases, older leaves dry up completely and senesce prematurely.
+2. **Whole Plant Stunting**:
+   - Deficient plants are visibly stunted, erect, and thin-stemmed with reduced leaf area.
+3. **Reduced Tillering**:
+   - Severely restricted number of tillers per hill, resulting in an open, sparse crop canopy.
+4. **Poor Panicle Development**:
+   - Small panicles with fewer grains and high proportion of unfilled spikelets, severely limiting grain yield.
+
+### How to Distinguish from Diseases:
+- **Nitrogen Deficiency vs. Tungro Disease**:
+  - Nitrogen deficiency produces uniform pale yellowing starting strictly from older leaves and progressing upward; plants do not show leafhopper feeding or dark blotches.
+  - Tungro produces vibrant orange-yellow discoloration, severe stunting, twisted leaves, and occurs in patchy clusters associated with Green Leafhopper infestation.
+- **Nitrogen Deficiency vs. Bacterial Blight**:
+  - Bacterial blight produces water-soaked, wavy, bleached white stripes with bacterial ooze crusts. Nitrogen deficiency produces smooth, uniform yellowing without lesions or wavy borders.
+
+---
+
+## 2. Corrective Management for Nitrogen Deficiency
+1. **Immediate In-Season Correction (Standing Crop)**:
+   - If nitrogen deficiency is observed at active tillering or panicle initiation, apply a top dressing of **urea at 20 to 25 kg N per hectare** (approx. 45 to 55 kg Urea per hectare).
+   - Ensure standing water is drained to a thin film before application to avoid nitrogen volatilization and runoff.
+2. **Emergency Foliar Application**:
+   - In cases of acute deficiency or waterlogged conditions where soil uptake is impaired, apply a **foliar spray of 1% to 2% urea solution** (10 to 20 grams urea dissolved per liter of clean water) early in the morning or late in the afternoon.
+3. **Long-Term Preventive Measures**:
+   - Base all nitrogen applications on regular soil testing or a Leaf Color Chart (LCC).
+   - Apply nitrogen in 3 split doses (basal, active tillering, and panicle initiation) rather than large single applications.
+   - Incorporate green manure crops (*Sesbania aculeata* / Dhaincha or *Crotalaria juncea* / Sunnhemp) or farmyard manure before puddling to enhance soil organic carbon and indigenous nitrogen-supplying capacity.

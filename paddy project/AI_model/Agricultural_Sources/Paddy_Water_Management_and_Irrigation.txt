@@ -1,0 +1,51 @@
+# Paddy (Rice) Water Management, Irrigation Requirements, and AWD Practices
+
+## Document Information
+- **Document Title**: Water Management in Lowland Rice: Total Water Requirement, Critical Irrigation Stages, and Alternate Wetting and Drying (AWD)
+- **Authoritative Source**: International Rice Research Institute (IRRI) & ICAR - National Rice Research Institute (ICAR-NRRI)
+- **Source Reference**: http://www.knowledgebank.irri.org/water-management & https://icar-nrri.gov.in/
+- **Institutional Authority**: IRRI Water Management Program & ICAR-NRRI Cuttack
+- **Crop**: Lowland Rice / Paddy (*Oryza sativa*)
+
+---
+
+## 1. Total Water Requirement for Paddy
+Paddy is a high water-consuming crop. The total water required by a transplanted lowland rice crop throughout its life cycle ranges between:
+- **1,200 mm to 1,400 mm** of water (equivalent to 12,000 to 14,000 cubic meters per hectare, or approximately 1.2 to 1.4 million liters per acre).
+- This total requirement accounts for:
+  - **Land preparation and puddling**: 200 mm to 250 mm.
+  - **Evapotranspiration (ET)**: 500 mm to 700 mm.
+  - **Seepage and percolation losses**: 400 mm to 500 mm (dependent on soil texture and compaction).
+
+---
+
+## 2. Growth Stage-Wise Water Management Guidelines
+
+### A. Land Preparation and Transplanting (0 to 7 DAT)
+- Keep the field thoroughly soaked during plowing and puddling.
+- At transplanting and during initial seedling establishment (first 7 days), maintain a shallow water depth of **2 cm to 3 cm** to prevent seedling desiccation and encourage rapid rooting.
+- Avoid deep flooding (>5 cm) immediately after transplanting, as it drowns young seedlings and delays tiller emergence.
+
+### B. Vegetative Stage / Active Tillering (8 to 35 DAT)
+- Maintain a shallow water depth of **2 cm to 5 cm**.
+- Shallow water promotes tillering, facilitates effective nutrient uptake, and suppresses broadleaf weed growth.
+
+### C. Alternate Wetting and Drying (AWD) Practice
+- **What is AWD?**: A scientifically proven water-saving technology developed by IRRI that reduces irrigation water consumption by 15% to 30% without reducing grain yield.
+- **How to practice AWD**:
+  1. Insert a perforated field water tube (10 cm diameter PVC pipe, 30 cm length with holes) 15 cm into the soil.
+  2. Irrigate the field to 5 cm standing water depth.
+  3. Allow the water level to naturally recede until the water table drops to **15 cm below the soil surface** (monitored inside the tube).
+  4. Once water reaches 15 cm below ground level, re-irrigate the field to a depth of 5 cm.
+  5. Repeat this cycle until the flowering stage.
+
+### D. Critical Stages: Flowering and Heading (Strictly Continuous Standing Water)
+- **Zero Moisture Stress Allowed**: From 1 week before flowering (booting/heading) until 10–14 days after flowering (milk/dough stage), maintain continuous shallow standing water of **3 cm to 5 cm**.
+- **Impact of Moisture Stress**: Water deficiency during flowering causes irreversible pollen sterility, unfertilized ovaries, high proportion of empty grains (chaffiness), and drastic yield loss.
+
+### E. Terminal Drainage Before Harvest
+- Completely drain standing water from the field **10 to 14 days before harvest**.
+- Terminal drainage ensures:
+  1. Uniform ripening and drying of rice panicles.
+  2. Hardening of the field surface to support manual harvesting or combine harvesters.
+  3. Prevention of grain germination in standing water.

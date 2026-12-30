@@ -1,0 +1,339 @@
+[
+  {
+    "id": 1,
+    "topic": "Rice Blast",
+    "question": "What fertilizers and nutrients are recommended for rice blast disease, how much should I apply per acre, and what precautions should I follow?",
+    "request_payload": {
+      "question": "What fertilizers and nutrients are recommended for rice blast disease, how much should I apply per acre, and what precautions should I follow?"
+    },
+    "http_status": 200,
+    "elapsed_ms": 909.5,
+    "response": {
+      "status": "success",
+      "category": "disease_fertilizer_management",
+      "question": "What fertilizers and nutrients are recommended for rice blast disease, how much should I apply per acre, and what precautions should I follow?",
+      "answer": "Based on the IRRI Rice Knowledge Bank guidelines for Blast (*Magnaporthe oryzae*):\n\n• **Avoid Excessive Nitrogen**: High nitrogen fertilizer rates promote dense, lush leaf tissues and drastically increase blast infection and severity.\n• **Split Nitrogen Application**: Apply nitrogen in 2 to 3 split applications (basal, active tillering, and panicle initiation) rather than large single doses.\n• **Apply Silicon (Calcium Silicate Slag)**: In silicon-deficient soils, applying calcium silicate slag strengthens epidermal cell walls, acting as a physical barrier against blast fungal penetration.\n• **Water Management**: Maintain adequate standing water (flood the field) after infection to reduce blast severity; avoid water stress during tillering.",
+      "retrieved_sources": [
+        "Blast (leaf and collar) - IRRI Rice Knowledge Bank.pdf (blast)"
+      ],
+      "top_similarity": 0.7476,
+      "is_grounded": true,
+      "disclaimer": "Information provided is grounded in verified IRRI and ICAR agricultural publications."
+    }
+  },
+  {
+    "id": 2,
+    "topic": "Bacterial Leaf Blight",
+    "question": "What fertilizer management is recommended for bacterial leaf blight, what is the quantity per acre, and what precautions should I take?",
+    "request_payload": {
+      "question": "What fertilizer management is recommended for bacterial leaf blight, what is the quantity per acre, and what precautions should I take?"
+    },
+    "http_status": 200,
+    "elapsed_ms": 47.9,
+    "response": {
+      "status": "success",
+      "category": "general_rag_retrieval",
+      "question": "What fertilizer management is recommended for bacterial leaf blight, what is the quantity per acre, and what precautions should I take?",
+      "answer": "Based on the official Bacterial blight - IRRI Rice Knowledge Bank.pdf (bacterial_leaf_blight):\n\ngrains and a high proportion of broken kernels. How to manage Planting resistant varieties has been proven to be the most efficient, most reliable, and cheapest way to control bacterial blight. Other disease control options include: Use balanced amounts of plant nutrients, especially nitrogen. Ensure good drainage of fields (in conventionally flooded crops) and nurseries. Keep fields clean. Remove...\n\nFor field-specific application, calibrate recommendations with your local agricultural extension service.",
+      "retrieved_sources": [
+        "Bacterial blight - IRRI Rice Knowledge Bank.pdf (bacterial_leaf_blight)",
+        "Paddy_Nutrient_Deficiency_Management.txt (nutrient_deficiency)",
+        "Sheath blight - IRRI Rice Knowledge Bank.pdf (sheath_blight)"
+      ],
+      "top_similarity": 0.6761,
+      "is_grounded": true,
+      "disclaimer": "Information provided is grounded in verified IRRI and ICAR agricultural publications."
+    }
+  },
+  {
+    "id": 3,
+    "topic": "Brown Spot",
+    "question": "Which fertilizers are recommended for brown spot disease, how much should I apply per acre, and what precautions are necessary?",
+    "request_payload": {
+      "question": "Which fertilizers are recommended for brown spot disease, how much should I apply per acre, and what precautions are necessary?"
+    },
+    "http_status": 200,
+    "elapsed_ms": 6.0,
+    "response": {
+      "status": "success",
+      "category": "symptom_disambiguation",
+      "question": "Which fertilizers are recommended for brown spot disease, how much should I apply per acre, and what precautions are necessary?",
+      "answer": "Brown spots on paddy leaves can be caused by multiple distinct issues:\n\n1. **Brown Spot Disease (*Bipolaris oryzae*)**:\n   • Symptoms: Small, circular to oval spots with a light brown center and dark brown to purplish border, often with a yellow halo.\n   • Predisposing factors: Poor soil fertility (potassium or manganese deficiency) or moisture stress.\n   • Management: Correct soil nutrient deficiencies (especially potassium), apply calcium silicate slag in silicon-deficient soils, treat seeds with hot water (53–54°C) or fungicides before planting, and consult local extension if foliar treatments are needed.\n\n2. **Leaf Blast (*Magnaporthe oryzae*)**:\n   • Symptoms: Spots are typically **spindle-shaped** (eye-shaped or diamond-shaped) with gray-white centers and brown margins.\n   • Predisposing factors: Excessive nitrogen fertilization and high relative humidity.\n\n3. **Bacterial Leaf Blight / Streak**:\n   • Produces elongated stripes or translucent streaks along leaf veins rather than circular spots.\n\n**Recommended Action**: Please check the shape of the lesions (spindle-shaped vs. circular oval). You can also upload a clear photo of the infected leaf to the **Disease Detection** tab for an automated computer vision diagnosis.",
+      "retrieved_sources": [
+        "Brown spot - IRRI Rice Knowledge Bank.pdf",
+        "Blast (leaf and collar) - IRRI Rice Knowledge Bank.pdf"
+      ],
+      "is_grounded": true
+    }
+  },
+  {
+    "id": 4,
+    "topic": "Stem Borer / Dead Heart",
+    "question": "What fertilizer management is suitable for paddy affected by stem borer, what quantity should I use per acre, and what precautions should I follow?",
+    "request_payload": {
+      "question": "What fertilizer management is suitable for paddy affected by stem borer, what quantity should I use per acre, and what precautions should I follow?"
+    },
+    "http_status": 200,
+    "elapsed_ms": 29.5,
+    "response": {
+      "status": "success",
+      "category": "pest_management",
+      "question": "What fertilizer management is suitable for paddy affected by stem borer, what quantity should I use per acre, and what precautions should I follow?",
+      "answer": "Integrated Management for Rice Yellow Stem Borer (*Scirpophaga incertulas*) (IRRI Guidelines):\n\n• **Seedling Leaf Tip Clipping**: Cut seedling leaf-tops before transplanting to destroy stem borer egg masses laid near the leaf tips.\n• **Pheromone Traps**: Install 5–8 pheromone traps per hectare for monitoring and mass trapping male moths.\n• **Biological Control**: Conserve natural egg parasitoids (*Trichogramma*, *Braconid*, and *Eulophid* wasps) and predatory spiders/beetles.\n• **Water & Cultural Management**: Raise irrigation water levels periodically to submerge eggs deposited on lower stems; harvest at ground level and plow/flood stubble.\n• **Chemical Insecticides**: The IRRI Rice Knowledge Bank source does not specify synthetic chemical insecticides, emphasizing cultural practices and biological parasitoids instead. If stem borer damage exceeds local economic threshold levels, consult your local Krishi Vigyan Kendra (KVK) or State Agricultural Department for approved, locally registered insecticide options.",
+      "retrieved_sources": [
+        "Stem borer - IRRI Rice Knowledge Bank.pdf (dead_heart)"
+      ],
+      "top_similarity": 0.4936,
+      "is_grounded": true,
+      "disclaimer": "Information provided is grounded in verified IRRI and ICAR agricultural publications."
+    }
+  },
+  {
+    "id": 5,
+    "topic": "Sheath Blight",
+    "question": "What fertilizers and nutrient management practices are recommended for sheath blight, how much should I apply per acre, and what precautions should I take?",
+    "request_payload": {
+      "question": "What fertilizers and nutrient management practices are recommended for sheath blight, how much should I apply per acre, and what precautions should I take?"
+    },
+    "http_status": 200,
+    "elapsed_ms": 120.4,
+    "response": {
+      "status": "success",
+      "category": "general_rag_retrieval",
+      "question": "What fertilizers and nutrient management practices are recommended for sheath blight, how much should I apply per acre, and what precautions should I take?",
+      "answer": "Based on the official Sheath blight - IRRI Rice Knowledge Bank.pdf (sheath_blight):\n\n6% in tropical Asia. How to manage There is currently no resistant rice variety available for cultivation. The main management options available to minimize sheath blight include: use a reasonable level of fertilizer adapted to the cropping season. use reasoned density of crop establishment (direct seeding or transplanting). carefully control of weeds, especially on the levees. drain rice fields r...\n\nFor field-specific application, calibrate recommendations with your local agricultural extension service.",
+      "retrieved_sources": [
+        "Bacterial blight - IRRI Rice Knowledge Bank.pdf (bacterial_leaf_blight)",
+        "Sheath blight - IRRI Rice Knowledge Bank.pdf (sheath_blight)"
+      ],
+      "top_similarity": 0.6207,
+      "is_grounded": true,
+      "disclaimer": "Information provided is grounded in verified IRRI and ICAR agricultural publications."
+    }
+  },
+  {
+    "id": 6,
+    "topic": "Leaf Scald",
+    "question": "What fertilizer management is recommended for leaf scald disease, what is the per-acre quantity, and what precautions should I follow?",
+    "request_payload": {
+      "question": "What fertilizer management is recommended for leaf scald disease, what is the per-acre quantity, and what precautions should I follow?"
+    },
+    "http_status": 200,
+    "elapsed_ms": 66.5,
+    "response": {
+      "status": "success",
+      "category": "general_rag_retrieval",
+      "question": "What fertilizer management is recommended for leaf scald disease, what is the per-acre quantity, and what precautions should I follow?",
+      "answer": "Based on the official Leaf scald - IRRI Rice Knowledge Bank.pdf (leaf_scald):\n\nrot, and a head blight that caused considerable sterility, flower deformation and glume discoloration. Infected leaf tips also split near the midrib especially when there are strong winds. Leaf scald can be confused with leaf blight. To confirm scald, visually examine the leaf for scalded appearance. Immerse cut leaves in clear water for 5−10 minutes, if no ooze comes out, then it is leaf scald. W...\n\nFor field-specific application, calibrate recommendations with your local agricultural extension service.",
+      "retrieved_sources": [
+        "Paddy_Nutrient_Deficiency_Management.txt (nutrient_deficiency)",
+        "Leaf scald - IRRI Rice Knowledge Bank.pdf (leaf_scald)"
+      ],
+      "top_similarity": 0.5689,
+      "is_grounded": true,
+      "disclaimer": "Information provided is grounded in verified IRRI and ICAR agricultural publications."
+    }
+  },
+  {
+    "id": 7,
+    "topic": "Bacterial Leaf Streak",
+    "question": "Which fertilizers are recommended for bacterial leaf streak, how much should I apply per acre, and what precautions are necessary?",
+    "request_payload": {
+      "question": "Which fertilizers are recommended for bacterial leaf streak, how much should I apply per acre, and what precautions are necessary?"
+    },
+    "http_status": 200,
+    "elapsed_ms": 56.5,
+    "response": {
+      "status": "success",
+      "category": "general_rag_retrieval",
+      "question": "Which fertilizers are recommended for bacterial leaf streak, how much should I apply per acre, and what precautions are necessary?",
+      "answer": "Based on the official Bacterial leaf streak - IRRI Rice Knowledge Bank.pdf (bacterial_leaf_streak):\n\nBacterial leaf streak may be confused with narrow brown spot. To confirm: leaf streak lesions are usually thinner than those of narrow brown spot narrow brown spot lesions are not translucent, nor do they produce bacterial ooze When the advancing part of the streaks are cut and placed in a glass with water, a mass of bacterial cells can usually be seen oozing out of the leaf, which makes the water...\n\nFor field-specific application, calibrate recommendations with your local agricultural extension service.",
+      "retrieved_sources": [
+        "Bacterial blight - IRRI Rice Knowledge Bank.pdf (bacterial_leaf_blight)",
+        "Paddy_Nutrient_Deficiency_Management.txt (nutrient_deficiency)",
+        "Bacterial leaf streak - IRRI Rice Knowledge Bank.pdf (bacterial_leaf_streak)"
+      ],
+      "top_similarity": 0.5857,
+      "is_grounded": true,
+      "disclaimer": "Information provided is grounded in verified IRRI and ICAR agricultural publications."
+    }
+  },
+  {
+    "id": 8,
+    "topic": "Rice Tungro",
+    "question": "What fertilizer management is suitable for rice tungro disease, what quantity should I apply per acre, and what precautions should I follow?",
+    "request_payload": {
+      "question": "What fertilizer management is suitable for rice tungro disease, what quantity should I apply per acre, and what precautions should I follow?"
+    },
+    "http_status": 200,
+    "elapsed_ms": 25.0,
+    "response": {
+      "status": "success",
+      "category": "general_rag_retrieval",
+      "question": "What fertilizer management is suitable for rice tungro disease, what quantity should I apply per acre, and what precautions should I follow?",
+      "answer": "Based on the official Tungro - IRRI Rice Knowledge Bank.pdf (tungro):\n\nTungro What it does Rice tungro disease is caused by the combination of two viruses, which are transmitted by leafhoppers. It causes leaf discoloration, stunted growth, reduced tiller numbers and sterile or partly filled grains. Tungro infects cultivated rice, some wild rice relatives and other grassy weeds commonly found in rice paddies. Why and where it occurs Tungro disease viruses are transmit...\n\nFor field-specific application, calibrate recommendations with your local agricultural extension service.",
+      "retrieved_sources": [
+        "Tungro - IRRI Rice Knowledge Bank.pdf (tungro)"
+      ],
+      "top_similarity": 0.679,
+      "is_grounded": true,
+      "disclaimer": "Information provided is grounded in verified IRRI and ICAR agricultural publications."
+    }
+  },
+  {
+    "id": 9,
+    "topic": "False Smut",
+    "question": "Which fertilizers and nutrient management practices are recommended for false smut, how much should I apply per acre, and what precautions should I take?",
+    "request_payload": {
+      "question": "Which fertilizers and nutrient management practices are recommended for false smut, how much should I apply per acre, and what precautions should I take?"
+    },
+    "http_status": 200,
+    "elapsed_ms": 6.3,
+    "response": {
+      "status": "success",
+      "category": "disease_management",
+      "question": "Which fertilizers and nutrient management practices are recommended for false smut, how much should I apply per acre, and what precautions should I take?",
+      "answer": "Integrated Management for False Smut (*Ustilaginoidea virens*) (IRRI Guidelines):\n\n• **Symptoms**: The fungus infects individual spikelets during flowering, transforming grains into large, velvety orange or greenish-black smut balls.\n• **Cultural & Water Management**: Avoid excessive nitrogen applications, especially at booting and heading. Practice Alternate Wetting and Drying (AWD) rather than permanent deep flooding.\n• **Sanitation**: Remove infected seeds, panicles, and plant debris after harvest. Clean harvest machinery thoroughly.\n• **Seed Care**: Treat seeds in hot water at 52°C for 10 minutes before sowing; plant certified disease-free seeds or resistant varieties.\n• **Chemical Protection Note**: If the field has a history of false smut, consult local agricultural extension for authorized protective sprays at late booting/early heading. Note that chemical sprays applied after smut balls are visible on mature panicles are ineffective (Source: IRRI Rice Knowledge Bank - False Smut Fact Sheet).",
+      "retrieved_sources": [
+        "False smut - IRRI Rice Knowledge Bank.pdf (false_smut)"
+      ],
+      "is_grounded": true
+    }
+  },
+  {
+    "id": 10,
+    "topic": "Leaf Smut",
+    "question": "What fertilizer management is recommended for leaf smut, what is the per-acre quantity, and what precautions should I follow?",
+    "request_payload": {
+      "question": "What fertilizer management is recommended for leaf smut, what is the per-acre quantity, and what precautions should I follow?"
+    },
+    "http_status": 200,
+    "elapsed_ms": 4.0,
+    "response": {
+      "status": "unverified",
+      "category": "unverified_knowledge",
+      "question": "What fertilizer management is recommended for leaf smut, what is the per-acre quantity, and what precautions should I follow?",
+      "answer": "The available agricultural source documents in this project do not contain verified management guidelines for Leaf Smut (Entyloma oryzae). Leaf Smut is a foliar fungal disease that causes small, angular black spots on leaf blades and is distinct from False Smut (Ustilaginoidea virens), which affects grains and panicles. To prevent crop injury, unverified chemical treatments are not provided. Please consult a qualified agricultural extension officer (AEO/KVK) for field inspection and verified local guidance.",
+      "retrieved_sources": [],
+      "is_grounded": false,
+      "disclaimer": "Verified management guidance for Leaf Smut is unavailable in the project source documents."
+    }
+  },
+  {
+    "id": 11,
+    "topic": "Recommended NPK Schedule per acre",
+    "question": "What is the recommended NPK fertilizer schedule for paddy per acre, and what precautions should I follow?",
+    "request_payload": {
+      "question": "What is the recommended NPK fertilizer schedule for paddy per acre, and what precautions should I follow?"
+    },
+    "http_status": 200,
+    "elapsed_ms": 102.5,
+    "response": {
+      "status": "success",
+      "category": "general_fertilizer_schedule",
+      "question": "What is the recommended NPK fertilizer schedule for paddy per acre, and what precautions should I follow?",
+      "answer": "Standard Paddy Fertilizer Schedule (ICAR-IIRR Baseline Reference for 100–120 kg N, 50–60 kg P2O5, 40–50 kg K2O/ha):\n\n1. **Basal Application (At Transplanting / Final Puddling)**:\n   • 100% of recommended Phosphorus (P2O5)\n   • 50% of recommended Potassium (K2O)\n   • 25% to 33% of recommended Nitrogen (N)\n   • 25 kg/ha Zinc Sulfate (ZnSO4) if soil is zinc-deficient (apply separately from DAP).\n\n2. **Active Tillering Stage (20 to 25 Days After Transplanting - DAT)**:\n   • 33% to 50% of recommended Nitrogen (N) top-dressed as urea.\n   • Drain standing water to a thin film before application; re-flood after 24 hours.\n\n3. **Panicle Initiation Stage (40 to 45 DAT)**:\n   • Remaining 25% Nitrogen (N)\n   • Remaining 50% Potassium (K2O) to promote grain filling and prevent lodging.\n\n**Important Caveat**: This schedule is an indicative research benchmark from ICAR-IIRR for high-yielding varieties. Fertilizer requirements are NOT universal and vary with geographic location, soil fertility, variety duration, and season. Farmers must follow Site-Specific Nutrient Management (SSNM) based on a Soil Health Card (soil test report) or consult their local Krishi Vigyan Kendra (KVK) / State Agricultural University extension service for tailored field dosages.",
+      "retrieved_sources": [
+        "Paddy_Crop_Growth_and_Best_Management_Practices.txt (crop_growth)",
+        "General_Paddy_Fertilizer_Schedule.txt (general_cultivation)"
+      ],
+      "top_similarity": 0.6825,
+      "is_grounded": true,
+      "disclaimer": "Information provided is grounded in verified IRRI and ICAR agricultural publications."
+    }
+  },
+  {
+    "id": 12,
+    "topic": "Adjustment by Soil Test, Variety & Growth Stage",
+    "question": "How should fertilizer quantities be adjusted according to soil test results, variety, and crop growth stage?",
+    "request_payload": {
+      "question": "How should fertilizer quantities be adjusted according to soil test results, variety, and crop growth stage?"
+    },
+    "http_status": 200,
+    "elapsed_ms": 41.8,
+    "response": {
+      "status": "success",
+      "category": "general_rag_retrieval",
+      "question": "How should fertilizer quantities be adjusted according to soil test results, variety, and crop growth stage?",
+      "answer": "Based on the official General_Paddy_Fertilizer_Schedule.txt (general_cultivation):\n\n# General Paddy (Rice) Fertilizer Schedule and Nutrient Management ## Document Information - **Document Title**: General Fertilizer Schedule and Balanced Nutrient Management for Lowland Paddy Cultivation - **Institutional Authority**: ICAR-IIRR Hyderabad, Ministry of Agriculture & Farmers Welfare, Government of India - **Crop**: Rice / Paddy (*Oryza sativa*) --- ## 1. General Recommended Nutrient ...\n\nFor field-specific application, calibrate recommendations with your local agricultural extension service.",
+      "retrieved_sources": [
+        "Paddy_Crop_Growth_and_Best_Management_Practices.txt (crop_growth)",
+        "General_Paddy_Fertilizer_Schedule.txt (general_cultivation)"
+      ],
+      "top_similarity": 0.5568,
+      "is_grounded": true,
+      "disclaimer": "Information provided is grounded in verified IRRI and ICAR agricultural publications."
+    }
+  },
+  {
+    "id": 13,
+    "topic": "Nitrogen Deficiency & Per-Acre Requirement",
+    "question": "What should I do if my paddy plants show nitrogen deficiency, and how much nitrogen fertilizer is required per acre?",
+    "request_payload": {
+      "question": "What should I do if my paddy plants show nitrogen deficiency, and how much nitrogen fertilizer is required per acre?"
+    },
+    "http_status": 200,
+    "elapsed_ms": 50.4,
+    "response": {
+      "status": "success",
+      "category": "nutrient_deficiency",
+      "question": "What should I do if my paddy plants show nitrogen deficiency, and how much nitrogen fertilizer is required per acre?",
+      "answer": "Nitrogen (N) Deficiency Management in Rice (IRRI RKB Guidelines):\n\n• **Symptoms**: Older (lower) leaves turn uniformly pale green to yellow starting from the tip backwards along the midrib. Whole plant is stunted with thin stems and severely reduced tillering.\n\n• **Immediate In-Season Correction**:\n  1. Top-dress **20 to 25 kg N per hectare** (approx. 45 to 55 kg Urea/ha) if the crop is at active tillering or panicle initiation.\n  2. For rapid emergency recovery, apply a **foliar spray of 1% to 2% urea solution** (10–20 g urea per liter of water) during early morning or late evening.\n\n• **Prevention**: Base fertilization on soil test recommendations or Leaf Color Chart (LCC), and apply nitrogen in 3 split doses.",
+      "retrieved_sources": [
+        "Paddy_Nutrient_Deficiency_Management.txt (nutrient_deficiency)",
+        "Paddy_Water_Management_and_Irrigation.txt (irrigation)",
+        "General_Paddy_Fertilizer_Schedule.txt (general_cultivation)"
+      ],
+      "top_similarity": 0.5656,
+      "is_grounded": true,
+      "disclaimer": "Information provided is grounded in verified IRRI and ICAR agricultural publications."
+    }
+  },
+  {
+    "id": 14,
+    "topic": "Management at Tillering & Panicle Initiation",
+    "question": "How can I manage fertilizer application during the tillering and panicle initiation stages of paddy?",
+    "request_payload": {
+      "question": "How can I manage fertilizer application during the tillering and panicle initiation stages of paddy?"
+    },
+    "http_status": 200,
+    "elapsed_ms": 52.3,
+    "response": {
+      "status": "success",
+      "category": "general_rag_retrieval",
+      "question": "How can I manage fertilizer application during the tillering and panicle initiation stages of paddy?",
+      "answer": "Based on the official Paddy_Crop_Growth_and_Best_Management_Practices.txt (crop_growth):\n\n# Paddy (Rice) Crop Growth and Good Agricultural Practices (GAP) ## Document Information - **Document Title**: Good Agricultural Practices for Maximizing Paddy Crop Growth, Vigour, and Yield Potential - **Authoritative Source**: International Rice Research Institute (IRRI) & ICAR - Indian Institute of Rice Research (ICAR-IIRR) - **Institutional Authority**: IRRI Crop & Environmental Sciences Divis...\n\nFor field-specific application, calibrate recommendations with your local agricultural extension service.",
+      "retrieved_sources": [
+        "Paddy_Crop_Growth_and_Best_Management_Practices.txt (crop_growth)",
+        "General_Paddy_Fertilizer_Schedule.txt (general_cultivation)"
+      ],
+      "top_similarity": 0.6422,
+      "is_grounded": true,
+      "disclaimer": "Information provided is grounded in verified IRRI and ICAR agricultural publications."
+    }
+  },
+  {
+    "id": 15,
+    "topic": "Same Schedule for All Diseases & Varieties",
+    "question": "Can I use the same fertilizer schedule for all paddy diseases and varieties? Explain with source-supported information.",
+    "request_payload": {
+      "question": "Can I use the same fertilizer schedule for all paddy diseases and varieties? Explain with source-supported information."
+    },
+    "http_status": 200,
+    "elapsed_ms": 47.0,
+    "response": {
+      "status": "success",
+      "category": "general_fertilizer_schedule",
+      "question": "Can I use the same fertilizer schedule for all paddy diseases and varieties? Explain with source-supported information.",
+      "answer": "Standard Paddy Fertilizer Schedule (ICAR-IIRR Baseline Reference for 100–120 kg N, 50–60 kg P2O5, 40–50 kg K2O/ha):\n\n1. **Basal Application (At Transplanting / Final Puddling)**:\n   • 100% of recommended Phosphorus (P2O5)\n   • 50% of recommended Potassium (K2O)\n   • 25% to 33% of recommended Nitrogen (N)\n   • 25 kg/ha Zinc Sulfate (ZnSO4) if soil is zinc-deficient (apply separately from DAP).\n\n2. **Active Tillering Stage (20 to 25 Days After Transplanting - DAT)**:\n   • 33% to 50% of recommended Nitrogen (N) top-dressed as urea.\n   • Drain standing water to a thin film before application; re-flood after 24 hours.\n\n3. **Panicle Initiation Stage (40 to 45 DAT)**:\n   • Remaining 25% Nitrogen (N)\n   • Remaining 50% Potassium (K2O) to promote grain filling and prevent lodging.\n\n**Important Caveat**: This schedule is an indicative research benchmark from ICAR-IIRR for high-yielding varieties. Fertilizer requirements are NOT universal and vary with geographic location, soil fertility, variety duration, and season. Farmers must follow Site-Specific Nutrient Management (SSNM) based on a Soil Health Card (soil test report) or consult their local Krishi Vigyan Kendra (KVK) / State Agricultural University extension service for tailored field dosages.",
+      "retrieved_sources": [
+        "Paddy_Water_Management_and_Irrigation.txt (irrigation)",
+        "Paddy_Crop_Growth_and_Best_Management_Practices.txt (crop_growth)",
+        "General_Paddy_Fertilizer_Schedule.txt (general_cultivation)"
+      ],
+      "top_similarity": 0.6418,
+      "is_grounded": true,
+      "disclaimer": "Information provided is grounded in verified IRRI and ICAR agricultural publications."
+    }
+  }
+]

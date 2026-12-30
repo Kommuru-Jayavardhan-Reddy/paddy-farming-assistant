@@ -1,0 +1,63 @@
+# Environment variables and secrets
+.env
+*.env
+backend/.env
+backend/.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+
+# Frontend dependencies and builds
+frotend/node_modules/
+frotend/dist/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Sensitive files
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+**/venv/
+__pycache__/
+*.pyc
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# Temporary and backup files
+backups/
+scratch/
+
+# Large AI model checkpoints - upload separately using Git LFS
+*.pth
+*.pt
+*.h5
+*.keras
+*.onnx
+*.safetensors
+
+# Dataset files
+datasets/
+dataset/
+AI_model/Dataset_Split/
+AI_model/gps/
+AI_model/research_visualizations/
+AI_model/step_5_to_10/Step 8/
+AI_model/step_5_to_10/Step 5/presentation_png/
+
+# Logs and temporary files
+*.log
+backend/tmp_mpl/
+backend/*.log
+backend/advisory/logs/*.jsonl
+backend/static/visualizations/gradcam/*.jpg

@@ -1,0 +1,262 @@
+[
+  {
+    "id": 1,
+    "disease": "Bacterial Leaf Blight (BLB)",
+    "question": "How much fertilizer should be applied per acre to paddy affected by Bacterial Leaf Blight?",
+    "http_status": 200,
+    "api_status": "success",
+    "category": "disease_fertilizer_management",
+    "answer": "**Fertilizer and Nutrient Management for Bacterial Leaf Blight (ICAR-IIRR Guidelines):**\n\n**Agronomic Role**: Balanced nutrition prevents excessive leaf succulence. Over-fertilization with nitrogen drastically thins cell walls and accelerates bacterial invasion.\n\n**Recommended Practice & Per-Acre Quantities**:\n• Baseline N-P-K: 40–48 kg N, 20–24 kg P2O5, 16–20 kg K2O per acre (equivalent to 100–120:50–60:40–50 kg/ha) in 3 splits.\n• Immediate Action upon Infection: Completely suspend nitrogen (urea) top-dressing as soon as blight lesions appear in the field.\n• Potassium Application: Top-dress additional Potassium as MOP (Muriate of Potash, 60% K2O) @ 15 kg per acre to harden epidermal tissue and reduce disease spread.\n• Zinc Application: Apply Zinc Sulfate (ZnSO4 21%) @ 10 kg/acre basally in zinc-deficient soils (apply separately from phosphate fertilizers).\n\n**Critical Precautions**:\n• Immediately suspend nitrogen (urea) top-dressing upon blight appearance.\n• Do not allow irrigation water to flow from infected plots to disease-free plots.\n• Avoid leaf clipping of seedlings during transplanting to prevent bacterial inoculation.\n\n**Important Caveat**: Fertilizer alone does NOT cure disease. Follow Soil Health Card recommendations for site-specific calibration.\n\nThis is guidance, not a substitute for expert advice.",
+    "retrieved_sources": [
+      "Paddy_Disease_Fertilizer_Pesticide_Advisory.md (Bacterial Leaf Blight)"
+    ],
+    "is_grounded": true
+  },
+  {
+    "id": 2,
+    "disease": "Bacterial Leaf Blight (BLB)",
+    "question": "Is any pesticide recommended for Bacterial Leaf Blight? If so, what is the recommended quantity per acre?",
+    "http_status": 200,
+    "api_status": "success",
+    "category": "disease_chemical_management",
+    "answer": "**Chemical Management for Bacterial Leaf Blight (CIBRC Approved Guidelines):**\n\n**Chemical Category**: Copper Protective Bactericide / Antibiotic Combination (CIBRC Approved)\n\n**Recommended Formulations & Dosages per Acre**:\n• **Copper Hydroxide 53.8% DF** (53.8% Dry Flowable (DF)):\n  - Dose per Acre: **600 g per acre**\n  - Dilution: Dissolve in 200 liters of water per acre\n  - Application Timing: Apply at early symptom detection using a knapsack sprayer; repeat after 10–12 days if disease pressure continues.\n  - Pre-Harvest Interval (PHI): 15–20 days Pre-Harvest Interval (PHI)\n\n• **Copper Oxychloride 50% WP + Streptocycline** (Copper Oxychloride 50% WP (500 g) + Streptocycline (30–40 g)):\n  - Dose per Acre: **500 g Copper Oxychloride + 30–40 g Streptocycline per acre**\n  - Dilution: Dissolve combination in 200 liters of water per acre\n  - Application Timing: Foliar spray during early morning or late afternoon after morning dew has dried.\n  - Pre-Harvest Interval (PHI): 15 days Pre-Harvest Interval (PHI)\n\n**Application Instructions**: Ensure thorough coverage of crop canopy. Spray early morning or late afternoon; do not spray during rain or strong winds.\n\n**Safety Precautions**:\n• Wear personal protective equipment (PPE): chemical-resistant rubber gloves, face mask, and eye goggles during mixing and spraying.\n• Do not spray against the wind or during hot midday sun.\n• Prevent chemical drift or container washings into irrigation canals, ponds, or drinking water sources.\n• Re-entry Interval (REI): 24 hours.\n\nThis is guidance, not a substitute for expert advice.",
+    "retrieved_sources": [
+      "Paddy_Disease_Fertilizer_Pesticide_Advisory.md (Bacterial Leaf Blight)"
+    ],
+    "is_grounded": true
+  },
+  {
+    "id": 3,
+    "disease": "Rice Blast",
+    "question": "How much fertilizer should be applied per acre to paddy affected by Rice Blast? Which fertilizer is suitable?",
+    "http_status": 200,
+    "api_status": "success",
+    "category": "disease_fertilizer_management",
+    "answer": "**Fertilizer and Nutrient Management for Blast (Leaf, Collar, Node, and Neck Blast) (ICAR-IIRR Guidelines):**\n\n**Agronomic Role**: Excessive nitrogen drastically accelerates blast severity by increasing leaf canopy density and succulence. Silicon strengthens epidermal cell walls as a physical barrier against fungal penetration.\n\n**Recommended Practice & Per-Acre Quantities**:\n• N-P-K Framework: 40–48 kg N, 20–24 kg P2O5, 16–20 kg K2O per acre (100–120:50–60:40–50 kg/ha).\n• Split Nitrogen: Apply nitrogen in 3 equal splits (1/3 basal, 1/3 at active tillering 20–25 DAT, 1/3 at panicle initiation 40–45 DAT). Never apply large single doses of urea.\n• Silicon Application: Apply Calcium Silicate Slag @ 400–800 kg per acre (1–2 tonnes/ha) basally during final land preparation in silicon-deficient soils.\n• Water Depth: Maintain continuous shallow standing water (2–5 cm) after leaf blast detection; drought stress drastically increases blast infection.\n\n**Critical Precautions**:\n• Avoid excessive nitrogen fertilizer; always split urea applications.\n• Maintain 2–5 cm standing water in the field; do not let the field dry out.\n• Spray neck blast fungicide at 5% panicle emergence before symptoms develop on panicles.\n\n**Important Caveat**: Fertilizer alone does NOT cure disease. Follow Soil Health Card recommendations for site-specific calibration.\n\nThis is guidance, not a substitute for expert advice.",
+    "retrieved_sources": [
+      "Paddy_Disease_Fertilizer_Pesticide_Advisory.md (Blast (Leaf, Collar, Node, and Neck Blast))"
+    ],
+    "is_grounded": true
+  },
+  {
+    "id": 4,
+    "disease": "Rice Blast",
+    "question": "Which fungicide should be used to control Rice Blast? What is the recommended dosage per acre?",
+    "http_status": 200,
+    "api_status": "success",
+    "category": "disease_chemical_management",
+    "answer": "**Chemical Management for Blast (Leaf, Collar, Node, and Neck Blast) (CIBRC Approved Guidelines):**\n\n**Chemical Category**: Systemic Triazole and Strobilurin Fungicides (CIBRC Registered)\n\n**Recommended Formulations & Dosages per Acre**:\n• **Tricyclazole 75% WP** (75% Wettable Powder (WP)):\n  - Dose per Acre: **120–160 g per acre (0.6–0.8 g/L)**\n  - Dilution: Dissolve in 200 liters of water per acre\n  - Application Timing: Leaf blast: apply at early lesion appearance (2–5% leaf area). Neck blast prevention: apply prophylactic spray at late boot stage (5% panicle emergence) and repeat at 50% heading.\n  - Pre-Harvest Interval (PHI): 30 days Pre-Harvest Interval (PHI)\n\n• **Isoprothiolane 40% EC** (40% Emulsifiable Concentrate (EC)):\n  - Dose per Acre: **300 ml per acre (1.5 ml/L)**\n  - Dilution: Dissolve in 200 liters of water per acre\n  - Application Timing: Apply at first symptom appearance or early heading.\n  - Pre-Harvest Interval (PHI): 30 days Pre-Harvest Interval (PHI)\n\n• **Azoxystrobin 18.2% + Difenoconazole 11.4% SC** (Suspension Concentrate (SC)):\n  - Dose per Acre: **200 ml per acre (1.0 ml/L)**\n  - Dilution: Dissolve in 200 liters of water per acre\n  - Application Timing: Apply at early disease onset; provides both protective and curative action.\n  - Pre-Harvest Interval (PHI): 25 days Pre-Harvest Interval (PHI)\n\n• **Kasugamycin 3% SL** (3% Soluble Liquid (SL)):\n  - Dose per Acre: **400–500 ml per acre (2.0–2.5 ml/L)**\n  - Dilution: Dissolve in 200 liters of water per acre\n  - Application Timing: Foliar spray at early lesion onset.\n  - Pre-Harvest Interval (PHI): 30 days Pre-Harvest Interval (PHI)\n\n**Application Instructions**: Ensure thorough foliar coverage using a knapsack sprayer with a hollow cone nozzle. Spray during morning or late evening.\n\n**Safety Precautions**:\n• Wear protective apron, rubber gloves, face mask, and eye protection during chemical handling.\n• Avoid spraying during windy conditions or immediately before expected rain.\n• Do not enter treated field until spray has dried completely (REI: 24 hours).\n• Dispose of empty chemical containers safely by triple-rinsing, puncturing, and burying.\n\nThis is guidance, not a substitute for expert advice.",
+    "retrieved_sources": [
+      "Paddy_Disease_Fertilizer_Pesticide_Advisory.md (Blast (Leaf, Collar, Node, and Neck Blast))"
+    ],
+    "is_grounded": true
+  },
+  {
+    "id": 5,
+    "disease": "Brown Spot",
+    "question": "How much fertilizer should be applied per acre to paddy affected by Brown Spot?",
+    "http_status": 200,
+    "api_status": "success",
+    "category": "disease_fertilizer_management",
+    "answer": "**Fertilizer and Nutrient Management for Brown Spot (ICAR-IIRR Guidelines):**\n\n**Agronomic Role**: Brown spot is predominantly a disease of nutrient-depleted, poorly fertile soils. Correcting soil deficiencies is the fundamental management requirement.\n\n**Recommended Practice & Per-Acre Quantities**:\n• Potassium Top-Dressing: Top-dress MOP (Muriate of Potash) @ 15–20 kg per acre in two splits (active tillering and panicle initiation) to restore nutrient balance.\n• Silicon Fertilization: Apply Calcium Silicate Slag @ 400–800 kg per acre basally in silicon-deficient soils.\n• Organic Matter: Incorporate 4–5 tonnes/acre of well-decomposed Farmyard Manure (FYM) or green manure (Sesbania / Dhaincha) before puddling.\n• Micronutrients: Correct manganese and zinc deficiencies based on Soil Health Card data.\n\n**Critical Precautions**:\n• Address underlying soil fertility issues (potassium and manganese).\n• Avoid water stress and drought during vegetative growth.\n\n**Important Caveat**: Fertilizer alone does NOT cure disease. Follow Soil Health Card recommendations for site-specific calibration.\n\nThis is guidance, not a substitute for expert advice.",
+    "retrieved_sources": [
+      "Paddy_Disease_Fertilizer_Pesticide_Advisory.md (Brown Spot)"
+    ],
+    "is_grounded": true
+  },
+  {
+    "id": 6,
+    "disease": "Brown Spot",
+    "question": "Which fungicide should be used to control Brown Spot? What is the recommended quantity per acre?",
+    "http_status": 200,
+    "api_status": "success",
+    "category": "disease_chemical_management",
+    "answer": "**Chemical Management for Brown Spot (CIBRC Approved Guidelines):**\n\n**Chemical Category**: Broad-Spectrum Protective and Curative Fungicides (CIBRC Registered)\n\n**Recommended Formulations & Dosages per Acre**:\n• **Mancozeb 75% WP** (75% Wettable Powder (WP)):\n  - Dose per Acre: **400–500 g per acre**\n  - Dilution: Dissolve in 200 liters of water per acre\n  - Application Timing: Apply foliar spray at booting and panicle emergence stages if lesions advance to upper canopy.\n  - Pre-Harvest Interval (PHI): 25 days Pre-Harvest Interval (PHI)\n\n• **Propiconazole 25% EC** (25% Emulsifiable Concentrate (EC)):\n  - Dose per Acre: **200 ml per acre (1.0 ml/L)**\n  - Dilution: Dissolve in 200 liters of water per acre\n  - Application Timing: Apply at early symptom emergence or late booting.\n  - Pre-Harvest Interval (PHI): 30 days Pre-Harvest Interval (PHI)\n\n• **Propineb 70% WP** (70% Wettable Powder (WP)):\n  - Dose per Acre: **600 g per acre**\n  - Dilution: Dissolve in 200 liters of water per acre\n  - Application Timing: Protective spray during vegetative stage.\n  - Pre-Harvest Interval (PHI): 25 days Pre-Harvest Interval (PHI)\n\n**Application Instructions**: Treat seeds prior to sowing as first-line defense. Foliar sprays are applied if infection reaches upper functional leaves.\n\n**Safety Precautions**:\n• Wear gloves, mask, and goggles during handling and spraying.\n• Avoid contamination of farm ponds, waterways, or drinking water sources.\n• Re-entry Interval (REI): 24 hours.\n\nThis is guidance, not a substitute for expert advice.",
+    "retrieved_sources": [
+      "Paddy_Disease_Fertilizer_Pesticide_Advisory.md (Brown Spot)"
+    ],
+    "is_grounded": true
+  },
+  {
+    "id": 7,
+    "disease": "Sheath Blight",
+    "question": "How should fertilizer management be carried out for paddy affected by Sheath Blight? What is the recommended quantity per acre?",
+    "http_status": 200,
+    "api_status": "success",
+    "category": "disease_fertilizer_management",
+    "answer": "**Fertilizer and Nutrient Management for Sheath Blight (ICAR-IIRR Guidelines):**\n\n**Agronomic Role**: Heavy nitrogen fertilization creates dense, humid micro-canopies and soft leaf sheaths that accelerate fungal infection cushions.\n\n**Recommended Practice & Per-Acre Quantities**:\n• Strictly limit nitrogen application to recommended levels (not exceeding 48 kg N/acre); avoid single heavy urea top-dressings.\n• Potassium Application: Apply recommended potassium (MOP @ 30–35 kg/acre total in 2 splits). An additional top-dressing of 15 kg MOP per acre at disease onset strengthens culm silica content and checks lesion ascent.\n• Incorporate well-decomposed organic manure (FYM @ 4–5 tonnes/acre) to stimulate antagonistic soil microflora.\n\n**Critical Precautions**:\n• Direct spray nozzle toward the lower stem base where the disease initiates.\n• Avoid excessive nitrogen and overly dense planting spacing.\n• Apply additional 15 kg MOP/acre to strengthen culms.\n\n**Important Caveat**: Fertilizer alone does NOT cure disease. Follow Soil Health Card recommendations for site-specific calibration.\n\nThis is guidance, not a substitute for expert advice.",
+    "retrieved_sources": [
+      "Paddy_Disease_Fertilizer_Pesticide_Advisory.md (Sheath Blight)"
+    ],
+    "is_grounded": true
+  },
+  {
+    "id": 8,
+    "disease": "Sheath Blight",
+    "question": "Which fungicide should be used to control Sheath Blight? What is the recommended dosage per acre?",
+    "http_status": 200,
+    "api_status": "success",
+    "category": "disease_chemical_management",
+    "answer": "**Chemical Management for Sheath Blight (CIBRC Approved Guidelines):**\n\n**Chemical Category**: Systemic Sheath Fungicides (CIBRC Registered)\n\n**Recommended Formulations & Dosages per Acre**:\n• **Hexaconazole 5% EC** (5% Emulsifiable Concentrate (EC)):\n  - Dose per Acre: **400 ml per acre (2.0 ml/L)**\n  - Dilution: Dissolve in 200 liters of water per acre\n  - Application Timing: Direct spray nozzle toward lower stem base and leaf sheaths at first detection when disease reaches ETL (10% hills affected).\n  - Pre-Harvest Interval (PHI): 30 days Pre-Harvest Interval (PHI)\n\n• **Validamycin 3% L** (3% Aqueous Solution (L)):\n  - Dose per Acre: **400–500 ml per acre (2.0–2.5 ml/L)**\n  - Dilution: Dissolve in 200 liters of water per acre\n  - Application Timing: Apply at early symptom appearance; repeat after 10–12 days if disease pressure continues.\n  - Pre-Harvest Interval (PHI): 14 days Pre-Harvest Interval (PHI)\n\n• **Thifluzamide 24% SC** (24% Suspension Concentrate (SC)):\n  - Dose per Acre: **150 ml per acre (0.75 ml/L)**\n  - Dilution: Dissolve in 200 liters of water per acre\n  - Application Timing: Apply at first lesion appearance on lower sheaths.\n  - Pre-Harvest Interval (PHI): 21 days Pre-Harvest Interval (PHI)\n\n• **Azoxystrobin 18.2% + Difenoconazole 11.4% SC** (Suspension Concentrate (SC)):\n  - Dose per Acre: **200 ml per acre (1.0 ml/L)**\n  - Dilution: Dissolve in 200 liters of water per acre\n  - Application Timing: Apply at tillering to late booting stage.\n  - Pre-Harvest Interval (PHI): 25 days Pre-Harvest Interval (PHI)\n\n• **Trifloxystrobin 25% + Tebuconazole 50% WG** (75% Water Dispersible Granules (WG)):\n  - Dose per Acre: **80 g per acre (0.4 g/L)**\n  - Dilution: Dissolve in 200 liters of water per acre\n  - Application Timing: Apply at early disease outbreak.\n  - Pre-Harvest Interval (PHI): 21 days Pre-Harvest Interval (PHI)\n\n**Application Instructions**: Direct the spray nozzle toward the lower stem base and leaf sheaths where lesions originate. Spraying only the top canopy will not control sheath blight.\n\n**Safety Precautions**:\n• Wear rubber boots, gloves, face mask, and eye protection. Direct spray downward; avoid spray drift.\n• Toxic to aquatic life; do not drain treated fields into fish ponds or natural water channels.\n• Re-entry Interval (REI): 24 hours.\n\nThis is guidance, not a substitute for expert advice.",
+    "retrieved_sources": [
+      "Paddy_Disease_Fertilizer_Pesticide_Advisory.md (Sheath Blight)"
+    ],
+    "is_grounded": true
+  },
+  {
+    "id": 9,
+    "disease": "Stem Borer / Dead Heart",
+    "question": "Which pesticide should be used for paddy showing Dead Heart symptoms? What is the recommended quantity per acre?",
+    "http_status": 200,
+    "api_status": "success",
+    "category": "disease_chemical_management",
+    "answer": "**Chemical Management for Rice Yellow Stem Borer (Dead Heart / White Head) (CIBRC Approved Guidelines):**\n\n**Chemical Category**: Systemic and Ingestion Insecticides (CIBRC Registered)\n\n**Recommended Formulations & Dosages per Acre**:\n• **Chlorantraniliprole 18.5% SC (Foliar)** (18.5% Suspension Concentrate (SC)):\n  - Dose per Acre: **60 ml per acre (0.3 ml/L)**\n  - Dilution: Dissolve in 200 liters of water per acre\n  - Application Timing: Apply when pest population crosses ETL (5% dead hearts or 1 egg mass/m²; 2% white heads at booting).\n  - Pre-Harvest Interval (PHI): 15 days Pre-Harvest Interval (PHI)\n\n• **Cartap Hydrochloride 50% SP (Foliar)** (50% Soluble Powder (SP)):\n  - Dose per Acre: **400 g per acre (2.0 g/L)**\n  - Dilution: Dissolve in 200 liters of water per acre\n  - Application Timing: Foliar spray when larvae hatch from egg masses.\n  - Pre-Harvest Interval (PHI): 21 days Pre-Harvest Interval (PHI)\n\n• **Chlorantraniliprole 0.4% GR (Granular)** (0.4% Granules (GR)):\n  - Dose per Acre: **4 kg per acre**\n  - Dilution: Broadcast evenly into 2–3 cm standing water\n  - Application Timing: Broadcast at 20–25 DAT; maintain standing water for 4–5 days.\n  - Pre-Harvest Interval (PHI): 15 days Pre-Harvest Interval (PHI)\n\n• **Fipronil 5% SC (Foliar)** (5% Suspension Concentrate (SC)):\n  - Dose per Acre: **400–500 ml per acre (2.0–2.5 ml/L)**\n  - Dilution: Dissolve in 200 liters of water per acre\n  - Application Timing: Apply at economic threshold level.\n  - Pre-Harvest Interval (PHI): 30 days Pre-Harvest Interval (PHI)\n\n**Application Instructions**: For sprays, direct spray to cover foliage and stem bases. For granules, ensure 2–3 cm standing water and do not drain for 7 days.\n\n**Safety Precautions**:\n• Wear rubber boots, gloves, and protective face shield. Do not touch granules with bare hands.\n• Do not release irrigation water from treated fields into public drainage for at least 7 days after granular application.\n• Highly toxic to aquatic organisms and bees; do not spray during flowering periods when honeybees forage.\n• Re-entry Interval (REI): 48 hours.\n\nThis is guidance, not a substitute for expert advice.",
+    "retrieved_sources": [
+      "Paddy_Disease_Fertilizer_Pesticide_Advisory.md (Rice Yellow Stem Borer (Dead Heart / White Head))"
+    ],
+    "is_grounded": true
+  },
+  {
+    "id": 10,
+    "disease": "Stem Borer / Dead Heart",
+    "question": "Does paddy affected by Stem Borer require any fertilizer? If so, what is the recommended quantity per acre?",
+    "http_status": 200,
+    "api_status": "success",
+    "category": "disease_fertilizer_management",
+    "answer": "**Fertilizer and Nutrient Management for Rice Yellow Stem Borer (Dead Heart / White Head) (ICAR-IIRR Guidelines):**\n\n**Agronomic Role**: Excessive nitrogen creates thick, soft, succulent tillers that attract ovipositing female moths and accelerate larval survival.\n\n**Recommended Practice & Per-Acre Quantities**:\n• Apply nitrogen strictly in split applications following soil-test recommendations (3 splits: basal, tillering, panicle initiation).\n• Avoid applying excess urea during early vegetative and late reproductive stages.\n\n**Critical Precautions**:\n• Clip seedling leaf-tips before transplanting to eliminate egg masses.\n• Do not apply excessive nitrogen which encourages moth oviposition.\n• Keep water standing for 4–5 days after granular insecticide application.\n\n**Important Caveat**: Fertilizer alone does NOT cure disease. Follow Soil Health Card recommendations for site-specific calibration.\n\nThis is guidance, not a substitute for expert advice.",
+    "retrieved_sources": [
+      "Paddy_Disease_Fertilizer_Pesticide_Advisory.md (Rice Yellow Stem Borer (Dead Heart / White Head))"
+    ],
+    "is_grounded": true
+  },
+  {
+    "id": 11,
+    "disease": "Leaf Streak",
+    "question": "How much fertilizer should be applied per acre to paddy affected by Leaf Streak?",
+    "http_status": 200,
+    "api_status": "success",
+    "category": "disease_fertilizer_management",
+    "answer": "**Fertilizer and Nutrient Management for Bacterial Leaf Streak (ICAR-IIRR Guidelines):**\n\n**Agronomic Role**: Balanced nutrition prevents mechanical fragility. High nitrogen rates promote lush vegetative growth that is easily wounded by wind abrasion.\n\n**Recommended Practice & Per-Acre Quantities**:\n• Apply standard N-P-K (40–48 kg N, 20–24 kg P2O5, 16–20 kg K2O per acre) in 3 equal splits (basal, tillering, panicle initiation).\n• Avoid single heavy doses of urea. Ensure adequate potassium nutrition to strengthen cell wall cellulose.\n\n**Critical Precautions**:\n• Avoid high nitrogen rates that promote succulent leaf tissue.\n• Drain field after heavy rains to reduce humidity in the micro-canopy.\n\n**Important Caveat**: Fertilizer alone does NOT cure disease. Follow Soil Health Card recommendations for site-specific calibration.\n\nThis is guidance, not a substitute for expert advice.",
+    "retrieved_sources": [
+      "Paddy_Disease_Fertilizer_Pesticide_Advisory.md (Bacterial Leaf Streak)"
+    ],
+    "is_grounded": true
+  },
+  {
+    "id": 12,
+    "disease": "Leaf Streak",
+    "question": "What chemical treatment is recommended for Leaf Streak? What is the recommended dosage per acre?",
+    "http_status": 200,
+    "api_status": "success",
+    "category": "disease_chemical_management",
+    "answer": "**Chemical Management for Bacterial Leaf Streak (CIBRC Approved Guidelines):**\n\n**Chemical Category**: Copper Protective Bactericide (CIBRC Approved)\n\n**Recommended Formulations & Dosages per Acre**:\n• **Copper Oxychloride 50% WP** (50% Wettable Powder (WP)):\n  - Dose per Acre: **500 g per acre**\n  - Dilution: Dissolve in 200 liters of water per acre\n  - Application Timing: Apply foliar spray at early streak onset or late booting stage if weather conditions favor epidemic spread.\n  - Pre-Harvest Interval (PHI): 15 days Pre-Harvest Interval (PHI)\n\n**Application Instructions**: Direct spray evenly across foliage using a knapsack sprayer.\n\n**Safety Precautions**:\n• Use PPE: gloves, face mask, and eye protection. Avoid inhaling spray mist.\n• Wash hands and face thoroughly with soap and water after application.\n• Re-entry Interval (REI): 24 hours.\n\nThis is guidance, not a substitute for expert advice.",
+    "retrieved_sources": [
+      "Paddy_Disease_Fertilizer_Pesticide_Advisory.md (Bacterial Leaf Streak)"
+    ],
+    "is_grounded": true
+  },
+  {
+    "id": 13,
+    "disease": "Leaf Scald",
+    "question": "Which fertilizer is suitable for paddy affected by Leaf Scald? What is the recommended quantity per acre?",
+    "http_status": 200,
+    "api_status": "success",
+    "category": "disease_fertilizer_management",
+    "answer": "**Fertilizer and Nutrient Management for Leaf Scald (ICAR-IIRR Guidelines):**\n\n**Agronomic Role**: High single doses of urea promote rapid foliar succulence. Balanced nutrition hardens leaf tissues.\n\n**Recommended Practice & Per-Acre Quantities**:\n• Apply nitrogen strictly in split applications (basal, tillering, panicle initiation).\n• Ensure balanced application of recommended phosphorus and potassium.\n\n**Critical Precautions**:\n• Avoid high single doses of nitrogen fertilizer.\n• Remove alternate grassy weeds from field bunds.\n\n**Important Caveat**: Fertilizer alone does NOT cure disease. Follow Soil Health Card recommendations for site-specific calibration.\n\nThis is guidance, not a substitute for expert advice.",
+    "retrieved_sources": [
+      "Paddy_Disease_Fertilizer_Pesticide_Advisory.md (Leaf Scald)"
+    ],
+    "is_grounded": true
+  },
+  {
+    "id": 14,
+    "disease": "Leaf Scald",
+    "question": "Which fungicide should be used to control Leaf Scald? What is the recommended dosage per acre?",
+    "http_status": 200,
+    "api_status": "success",
+    "category": "disease_chemical_management",
+    "answer": "**Chemical Management for Leaf Scald (CIBRC Approved Guidelines):**\n\n**Chemical Category**: Protective and Systemic Fungicides (CIBRC Registered)\n\n**Recommended Formulations & Dosages per Acre**:\n• **Mancozeb 75% WP** (75% Wettable Powder (WP)):\n  - Dose per Acre: **400–500 g per acre**\n  - Dilution: Dissolve in 200 liters of water per acre\n  - Application Timing: Apply at early symptom detection on foliage.\n  - Pre-Harvest Interval (PHI): 20 days Pre-Harvest Interval (PHI)\n\n• **Carbendazim 50% WP** (50% Wettable Powder (WP)):\n  - Dose per Acre: **200 g per acre**\n  - Dilution: Dissolve in 200 liters of water per acre\n  - Application Timing: Apply foliar spray when lesions progress along leaf tips.\n  - Pre-Harvest Interval (PHI): 15 days Pre-Harvest Interval (PHI)\n\n• **Copper Oxychloride 50% WP** (50% Wettable Powder (WP)):\n  - Dose per Acre: **500 g per acre**\n  - Dilution: Dissolve in 200 liters of water per acre\n  - Application Timing: Protective foliar spray.\n  - Pre-Harvest Interval (PHI): 15 days Pre-Harvest Interval (PHI)\n\n**Application Instructions**: Direct spray over crop foliage. Treat seeds before sowing as primary prevention.\n\n**Safety Precautions**:\n• Wear standard PPE: gloves, mask, and protective clothing.\n• Wash skin and equipment thoroughly after application.\n• Re-entry Interval (REI): 24 hours.\n\nThis is guidance, not a substitute for expert advice.",
+    "retrieved_sources": [
+      "Paddy_Disease_Fertilizer_Pesticide_Advisory.md (Leaf Scald)"
+    ],
+    "is_grounded": true
+  },
+  {
+    "id": 15,
+    "disease": "Downy Mildew",
+    "question": "How should fertilizer management be carried out for paddy affected by Downy Mildew? How much fertilizer should be applied per acre?",
+    "http_status": 200,
+    "api_status": "success",
+    "category": "disease_fertilizer_management",
+    "answer": "**Fertilizer and Nutrient Management for Rice Downy Mildew (ICAR-IIRR Guidelines):**\n\n**Agronomic Role**: Balanced fertilization; avoid excess nitrogen in low-lying, poorly drained fields.\n\n**Recommended Practice & Per-Acre Quantities**:\n• Follow balanced N-P-K (40:20:20 kg/acre) based on Soil Health Card.\n• Ensure phosphorus is applied basally for root vigor and disease resistance.\n\n**Critical Precautions**:\n• Avoid planting in low-lying areas prone to prolonged flooding.\n• Ensure good drainage in nursery beds.\n\n**Important Caveat**: Fertilizer alone does NOT cure disease. Follow Soil Health Card recommendations for site-specific calibration.\n\nThis is guidance, not a substitute for expert advice.",
+    "retrieved_sources": [
+      "Paddy_Disease_Fertilizer_Pesticide_Advisory.md (Rice Downy Mildew)"
+    ],
+    "is_grounded": true
+  },
+  {
+    "id": 16,
+    "disease": "Downy Mildew",
+    "question": "Which fungicide is recommended for Downy Mildew? What is the recommended dosage per acre?",
+    "http_status": 200,
+    "api_status": "success",
+    "category": "disease_chemical_management",
+    "answer": "**Chemical Management for Rice Downy Mildew (CIBRC Approved Guidelines):**\n\n**Chemical Category**: Systemic Oomycete Fungicide (CIBRC Registered)\n\n**Recommended Formulations & Dosages per Acre**:\n• **Metalaxyl 35% WS (Seed Dressing)** (35% Water Soluble Powder (WS)):\n  - Dose per Acre: **2–3 g per kg seed**\n  - Dilution: Slurry treatment on seeds before sowing\n  - Application Timing: Pre-sowing seed treatment (mandatory prevention in endemic areas).\n  - Pre-Harvest Interval (PHI): Seed treatment prior to planting\n\n• **Metalaxyl 8% + Mancozeb 64% WP (Foliar)** (Wettable Powder (WP)):\n  - Dose per Acre: **500 g per acre**\n  - Dilution: Dissolve in 200 liters of water per acre\n  - Application Timing: Apply foliar spray if early symptoms appear in nursery or standing crop.\n  - Pre-Harvest Interval (PHI): 25 days Pre-Harvest Interval (PHI)\n\n**Application Instructions**: Treat seeds prior to sowing. Apply foliar spray with a knapsack sprayer.\n\n**Safety Precautions**:\n• Standard PPE: rubber gloves and mask during seed dressing and spray.\n• Re-entry Interval (REI): 24 hours.\n\nThis is guidance, not a substitute for expert advice.",
+    "retrieved_sources": [
+      "Paddy_Disease_Fertilizer_Pesticide_Advisory.md (Rice Downy Mildew)"
+    ],
+    "is_grounded": true
+  },
+  {
+    "id": 17,
+    "disease": "Hispa",
+    "question": "Which pesticide should be used if paddy is affected by Hispa? What is the recommended quantity per acre for spraying?",
+    "http_status": 200,
+    "api_status": "success",
+    "category": "disease_chemical_management",
+    "answer": "**Chemical Management for Rice Hispa (CIBRC Approved Guidelines):**\n\n**Chemical Category**: Contact and Stomach Insecticides (CIBRC Registered)\n\n**Recommended Formulations & Dosages per Acre**:\n• **Chlorpyrifos 20% EC** (20% Emulsifiable Concentrate (EC)):\n  - Dose per Acre: **400–500 ml per acre (2.0–2.5 ml/L)**\n  - Dilution: Dissolve in 200 liters of water per acre\n  - Application Timing: Apply foliar spray when beetle count reaches 1–2 adults/hill or 2 damaged leaves/hill.\n  - Pre-Harvest Interval (PHI): 30 days Pre-Harvest Interval (PHI)\n\n• **Quinalphos 25% EC** (25% Emulsifiable Concentrate (EC)):\n  - Dose per Acre: **400 ml per acre (2.0 ml/L)**\n  - Dilution: Dissolve in 200 liters of water per acre\n  - Application Timing: Apply when pest population crosses economic threshold.\n  - Pre-Harvest Interval (PHI): 15 days Pre-Harvest Interval (PHI)\n\n• **Profenofos 50% EC** (50% Emulsifiable Concentrate (EC)):\n  - Dose per Acre: **400 ml per acre (2.0 ml/L)**\n  - Dilution: Dissolve in 200 liters of water per acre\n  - Application Timing: Foliar spray for severe infestation.\n  - Pre-Harvest Interval (PHI): 20 days Pre-Harvest Interval (PHI)\n\n**Application Instructions**: Direct spray evenly across foliage to target both adult beetles on the leaf surface and grubs inside mines.\n\n**Safety Precautions**:\n• Organophosphates are toxic: wear rubber boots, face mask, rubber gloves, and goggles.\n• Never spray against wind direction. Do not spray near water reservoirs or beehives.\n• Re-entry Interval (REI): 48 hours.\n\nThis is guidance, not a substitute for expert advice.",
+    "retrieved_sources": [
+      "Paddy_Disease_Fertilizer_Pesticide_Advisory.md (Rice Hispa)"
+    ],
+    "is_grounded": true
+  },
+  {
+    "id": 18,
+    "disease": "Hispa",
+    "question": "Does paddy affected by Hispa require any changes in fertilizer management? If so, how much fertilizer should be applied per acre?",
+    "http_status": 200,
+    "api_status": "success",
+    "category": "disease_fertilizer_management",
+    "answer": "**Fertilizer and Nutrient Management for Rice Hispa (ICAR-IIRR Guidelines):**\n\n**Agronomic Role**: Avoid high nitrogen fertilization. Dense, lush leaf canopies encourage hispa colonization and egg laying.\n\n**Recommended Practice & Per-Acre Quantities**:\n• Apply nitrogen in 3 split doses based on soil test calibration.\n• Avoid excess urea top-dressings during hispa outbreak periods.\n\n**Critical Precautions**:\n• Clip seedling shoot tips before transplanting to destroy grubs and eggs.\n• Do not over-fertilize with nitrogen.\n\n**Important Caveat**: Fertilizer alone does NOT cure disease. Follow Soil Health Card recommendations for site-specific calibration.\n\nThis is guidance, not a substitute for expert advice.",
+    "retrieved_sources": [
+      "Paddy_Disease_Fertilizer_Pesticide_Advisory.md (Rice Hispa)"
+    ],
+    "is_grounded": true
+  },
+  {
+    "id": 19,
+    "disease": "Tungro",
+    "question": "How much fertilizer should be applied per acre to paddy affected by Tungro?",
+    "http_status": 200,
+    "api_status": "success",
+    "category": "disease_fertilizer_management",
+    "answer": "**Fertilizer and Nutrient Management for Rice Tungro Disease (ICAR-IIRR Guidelines):**\n\n**Agronomic Role**: Fertilizer CANNOT cure viral infections. Applying extra nitrogen to 'green up' stunted yellow plants is ineffective and attracts more leafhopper vectors.\n\n**Recommended Practice & Per-Acre Quantities**:\n• Maintain balanced N-P-K nutrition (40:20:20 kg/acre) in 3 splits.\n• Avoid excess nitrogen top-dressing which stimulates vector reproduction.\n\n**Critical Precautions**:\n• Fertilizers cannot cure tungro virus; do not add extra urea.\n• Insecticides control the green leafhopper vector, not the virus directly.\n• Rogue out and destroy infected hills immediately to remove virus reservoirs.\n\n**Important Caveat**: Fertilizer alone does NOT cure disease. Follow Soil Health Card recommendations for site-specific calibration.\n\nThis is guidance, not a substitute for expert advice.",
+    "retrieved_sources": [
+      "Paddy_Disease_Fertilizer_Pesticide_Advisory.md (Rice Tungro Disease)"
+    ],
+    "is_grounded": true
+  },
+  {
+    "id": 20,
+    "disease": "Tungro",
+    "question": "Which pesticide should be used to control Rice Tungro? What is the recommended dosage per acre?",
+    "http_status": 200,
+    "api_status": "success",
+    "category": "disease_chemical_management",
+    "answer": "**Chemical Management for Rice Tungro Disease (CIBRC Approved Guidelines):**\n\n**Chemical Category**: Systemic Neonicotinoid Insecticides for Vector Control (CIBRC Registered)\n\n**Recommended Formulations & Dosages per Acre**:\n• **Thiamethoxam 25% WG** (25% Water Dispersible Granules (WG)):\n  - Dose per Acre: **40 g per acre (0.2 g/L)**\n  - Dilution: Dissolve in 200 liters of water per acre\n  - Application Timing: Foliar spray directed at the base and foliage where green leafhoppers congregate when population reaches ETL (1 GLH/tiller in endemic areas).\n  - Pre-Harvest Interval (PHI): 15 days Pre-Harvest Interval (PHI)\n\n• **Imidacloprid 17.8% SL** (17.8% Soluble Liquid (SL)):\n  - Dose per Acre: **40–50 ml per acre (0.2–0.25 ml/L)**\n  - Dilution: Dissolve in 200 liters of water per acre\n  - Application Timing: Apply at early vector detection or nursery stage.\n  - Pre-Harvest Interval (PHI): 21 days Pre-Harvest Interval (PHI)\n\n• **Dinotefuran 20% SG** (20% Soluble Granules (SG)):\n  - Dose per Acre: **60–80 g per acre (0.3–0.4 g/L)**\n  - Dilution: Dissolve in 200 liters of water per acre\n  - Application Timing: Apply when leafhopper nymphs or adults appear.\n  - Pre-Harvest Interval (PHI): 21 days Pre-Harvest Interval (PHI)\n\n**Application Instructions**: Direct spray toward plant base and foliage where leafhoppers congregate. Chemical sprays target the insect vector, NOT the virus directly.\n\n**Safety Precautions**:\n• Neonicotinoids are toxic to honeybees: never spray during active bee pollination hours. Spray late in the evening.\n• Wear PPE: chemical-resistant gloves, face mask, and overalls. Wash thoroughly after application.\n• Re-entry Interval (REI): 24 hours.\n\nThis is guidance, not a substitute for expert advice.",
+    "retrieved_sources": [
+      "Paddy_Disease_Fertilizer_Pesticide_Advisory.md (Rice Tungro Disease)"
+    ],
+    "is_grounded": true
+  }
+]

@@ -1,0 +1,223 @@
+{
+  "evaluation_timestamp": "2026-11-28T20:06:28Z",
+  "total_qa_tests": 10,
+  "passed_qa_tests": 10,
+  "failed_qa_tests": 0,
+  "qa_accuracy_percentage": 100.0,
+  "checkpoint_verified": true,
+  "predict_api_verified": true,
+  "test_results": [
+    {
+      "test_id": 1,
+      "name": "Disease-Specific Question",
+      "category": "Disease-Specific",
+      "question": "What fertilizer should I use for blast disease in paddy?",
+      "status": "PASS",
+      "api_endpoint": "POST /qa",
+      "answer": "Based on the IRRI Rice Knowledge Bank guidelines for Blast (*Magnaporthe oryzae*):\n\n\u2022 **Avoid Excessive Nitrogen**: High nitrogen fertilizer rates promote dense, lush leaf tissues and drastically increase blast infection and severity.\n\u2022 **Split Nitrogen Application**: Apply nitrogen in 2 to 3 split applications (basal, active tillering, and panicle initiation) rather than large single doses.\n\u2022 **Apply Silicon (Calcium Silicate Slag)**: In silicon-deficient soils, applying calcium silicate slag strengthens epidermal cell walls, acting as a physical barrier against blast fungal penetration.\n\u2022 **Water Management**: Maintain adequate standing water (flood the field) after infection to reduce blast severity; avoid water stress during tillering.",
+      "category_detected": "disease_fertilizer_management",
+      "matched_topics": [
+        "split nitrogen",
+        "calcium silicate",
+        "silicon"
+      ],
+      "retrieved_sources": [
+        "Blast (leaf and collar) - IRRI Rice Knowledge Bank.pdf (blast)"
+      ],
+      "is_relevant": true,
+      "is_factually_supported": true
+    },
+    {
+      "test_id": 2,
+      "name": "General Cultivation",
+      "category": "General Cultivation",
+      "question": "What is the fertilizer schedule for paddy?",
+      "status": "PASS",
+      "api_endpoint": "POST /qa",
+      "answer": "Standard Paddy Fertilizer Schedule (ICAR-IIRR Baseline Reference for 100\u2013120 kg N, 50\u201360 kg P2O5, 40\u201350 kg K2O/ha):\n\n1. **Basal Application (At Transplanting / Final Puddling)**:\n   \u2022 100% of recommended Phosphorus (P2O5)\n   \u2022 50% of recommended Potassium (K2O)\n   \u2022 25% to 33% of recommended Nitrogen (N)\n   \u2022 25 kg/ha Zinc Sulfate (ZnSO4) if soil is zinc-deficient (apply separately from DAP).\n\n2. **Active Tillering Stage (20 to 25 Days After Transplanting - DAT)**:\n   \u2022 33% to 50% of recommended Nitrogen (N) top-dressed as urea.\n   \u2022 Drain standing water to a thin film before application; re-flood after 24 hours.\n\n3. **Panicle Initiation Stage (40 to 45 DAT)**:\n   \u2022 Remaining 25% Nitrogen (N)\n   \u2022 Remaining 50% Potassium (K2O) to promote grain filling and prevent lodging.\n\n**Important Caveat**: This schedule is an indicative research benchmark from ICAR-IIRR for high-yielding varieties. Fertilizer requirements are NOT universal and vary with geographic location, soil fertility, variety duration, and season. Farmers must follow Site-Specific Nutrient Management (SSNM) based on a Soil Health Card (soil test report) or consult their local Krishi Vigyan Kendra (KVK) / State Agricultural University extension service for tailored field dosages.",
+      "category_detected": "general_fertilizer_schedule",
+      "matched_topics": [
+        "basal",
+        "active tillering",
+        "panicle initiation",
+        "caveat"
+      ],
+      "retrieved_sources": [
+        "General_Paddy_Fertilizer_Schedule.txt (general_cultivation)",
+        "Paddy_Crop_Growth_and_Best_Management_Practices.txt (crop_growth)",
+        "Paddy_Water_Management_and_Irrigation.txt (irrigation)"
+      ],
+      "is_relevant": true,
+      "is_factually_supported": true
+    },
+    {
+      "test_id": 3,
+      "name": "Symptom-Based Question",
+      "category": "Symptom Disambiguation",
+      "question": "My paddy leaves have brown spots. What should I do?",
+      "status": "PASS",
+      "api_endpoint": "POST /qa",
+      "answer": "Brown spots on paddy leaves can be caused by multiple distinct issues:\n\n1. **Brown Spot Disease (*Bipolaris oryzae*)**:\n   \u2022 Symptoms: Small, circular to oval spots with a light brown center and dark brown to purplish border, often with a yellow halo.\n   \u2022 Predisposing factors: Poor soil fertility (potassium or manganese deficiency) or moisture stress.\n   \u2022 Management: Correct soil nutrient deficiencies (especially potassium), apply calcium silicate slag in silicon-deficient soils, treat seeds with hot water (53\u201354\u00b0C) or fungicides before planting, and consult local extension if foliar treatments are needed.\n\n2. **Leaf Blast (*Magnaporthe oryzae*)**:\n   \u2022 Symptoms: Spots are typically **spindle-shaped** (eye-shaped or diamond-shaped) with gray-white centers and brown margins.\n   \u2022 Predisposing factors: Excessive nitrogen fertilization and high relative humidity.\n\n3. **Bacterial Leaf Blight / Streak**:\n   \u2022 Produces elongated stripes or translucent streaks along leaf veins rather than circular spots.\n\n**Recommended Action**: Please check the shape of the lesions (spindle-shaped vs. circular oval). You can also upload a clear photo of the infected leaf to the **Disease Detection** tab for an automated computer vision diagnosis.",
+      "category_detected": "symptom_disambiguation",
+      "matched_topics": [
+        "brown spot",
+        "blast",
+        "spindle-shaped",
+        "circular"
+      ],
+      "retrieved_sources": [
+        "Brown spot - IRRI Rice Knowledge Bank.pdf",
+        "Blast (leaf and collar) - IRRI Rice Knowledge Bank.pdf"
+      ],
+      "is_relevant": true,
+      "is_factually_supported": true
+    },
+    {
+      "test_id": 4,
+      "name": "Pest Management",
+      "category": "Pest Management",
+      "question": "How can I control stem borer in paddy?",
+      "status": "PASS",
+      "api_endpoint": "POST /qa",
+      "answer": "Integrated Management for Rice Yellow Stem Borer (*Scirpophaga incertulas*) (IRRI Guidelines):\n\n\u2022 **Seedling Leaf Tip Clipping**: Cut seedling leaf-tops before transplanting to destroy stem borer egg masses laid near the leaf tips.\n\u2022 **Pheromone Traps**: Install 5\u20138 pheromone traps per hectare for monitoring and mass trapping male moths.\n\u2022 **Biological Control**: Conserve natural egg parasitoids (*Trichogramma*, *Braconid*, and *Eulophid* wasps) and predatory spiders/beetles.\n\u2022 **Water & Cultural Management**: Raise irrigation water levels periodically to submerge eggs deposited on lower stems; harvest at ground level and plow/flood stubble.\n\u2022 **Chemical Insecticides**: The IRRI Rice Knowledge Bank source does not specify synthetic chemical insecticides, emphasizing cultural practices and biological parasitoids instead. If stem borer damage exceeds local economic threshold levels, consult your local Krishi Vigyan Kendra (KVK) or State Agricultural Department for approved, locally registered insecticide options.",
+      "category_detected": "pest_management",
+      "matched_topics": [
+        "pheromone traps",
+        "economic threshold"
+      ],
+      "retrieved_sources": [
+        "Stem borer - IRRI Rice Knowledge Bank.pdf (dead_heart)"
+      ],
+      "is_relevant": true,
+      "is_factually_supported": true
+    },
+    {
+      "test_id": 5,
+      "name": "Irrigation",
+      "category": "Irrigation",
+      "question": "How much water does paddy require?",
+      "status": "PASS",
+      "api_endpoint": "POST /qa",
+      "answer": "Paddy Crop Water Requirements and Irrigation Management (IRRI & ICAR-NRRI Guidelines):\n\n\u2022 **Total Water Requirement**: A lowland transplanted rice crop requires approximately **1,200 mm to 1,400 mm** of water across its entire life cycle (including puddling, evapotranspiration, and percolation).\n\n\u2022 **Stage-Wise Guidelines**:\n  1. **Transplanting to 7 DAT**: Keep shallow water of **2\u20133 cm** to prevent seedling shock and assist root establishment.\n  2. **Active Tillering (8\u201335 DAT)**: Maintain shallow water of **2\u20135 cm** to promote tiller growth and suppress weeds.\n  3. **Alternate Wetting and Drying (AWD)**: Allow water to recede to 15 cm below soil surface before re-irrigating to 5 cm depth. This saves 15\u201330% water without reducing yield.\n  4. **Flowering and Heading**: Keep continuous shallow standing water (3\u20135 cm). **Zero moisture stress** is permitted at flowering, as drought causes empty grains.\n  5. **Terminal Drainage**: Drain the field completely **10 to 14 days before harvest** for uniform ripening.",
+      "category_detected": "water_management",
+      "matched_topics": [
+        "1,200",
+        "1,400",
+        "alternate wetting and drying",
+        "flowering"
+      ],
+      "retrieved_sources": [
+        "General_Paddy_Fertilizer_Schedule.txt (general_cultivation)",
+        "Paddy_Crop_Growth_and_Best_Management_Practices.txt (crop_growth)",
+        "Paddy_Water_Management_and_Irrigation.txt (irrigation)"
+      ],
+      "is_relevant": true,
+      "is_factually_supported": true
+    },
+    {
+      "test_id": 6,
+      "name": "Nutrient Management",
+      "category": "Nutrient Management",
+      "question": "What should I do if my paddy has nitrogen deficiency?",
+      "status": "PASS",
+      "api_endpoint": "POST /qa",
+      "answer": "Nitrogen (N) Deficiency Management in Rice (IRRI RKB Guidelines):\n\n\u2022 **Symptoms**: Older (lower) leaves turn uniformly pale green to yellow starting from the tip backwards along the midrib. Whole plant is stunted with thin stems and severely reduced tillering.\n\n\u2022 **Immediate In-Season Correction**:\n  1. Top-dress **20 to 25 kg N per hectare** (approx. 45 to 55 kg Urea/ha) if the crop is at active tillering or panicle initiation.\n  2. For rapid emergency recovery, apply a **foliar spray of 1% to 2% urea solution** (10\u201320 g urea per liter of water) during early morning or late evening.\n\n\u2022 **Prevention**: Base fertilization on soil test recommendations or Leaf Color Chart (LCC), and apply nitrogen in 3 split doses.",
+      "category_detected": "nutrient_deficiency",
+      "matched_topics": [
+        "top-dress",
+        "foliar spray",
+        "urea"
+      ],
+      "retrieved_sources": [
+        "General_Paddy_Fertilizer_Schedule.txt (general_cultivation)",
+        "Paddy_Crop_Growth_and_Best_Management_Practices.txt (crop_growth)",
+        "Paddy_Nutrient_Deficiency_Management.txt (nutrient_deficiency)"
+      ],
+      "is_relevant": true,
+      "is_factually_supported": true
+    },
+    {
+      "test_id": 7,
+      "name": "General Question Without Disease Name",
+      "category": "Good Agricultural Practices",
+      "question": "How can I improve paddy crop growth?",
+      "status": "PASS",
+      "api_endpoint": "POST /qa",
+      "answer": "Good Agricultural Practices (GAP) to Maximize Paddy Crop Growth and Yield (IRRI & ICAR Guidelines):\n\n1. **Seed Quality & Treatment**: Use certified, high-germination (>85%) seeds. Treat with Carbendazim/Thiram (2 g/kg) or hot water (53\u00b0C for 10 min) to eradicate seed-borne diseases.\n2. **Optimal Seedling Age**: Transplant seedlings at **18\u201322 days old** (4-leaf stage). Overaged seedlings (>30 days) suffer severe transplant shock and reduced tillering.\n3. **Spacing & Plant Density**: Maintain **20 cm x 15 cm** spacing with 2\u20133 seedlings per hill planted shallowly (2\u20133 cm depth).\n4. **Balanced Split Nutrition**: Apply balanced N-P-K (100:50:50 kg/ha) in 3 splits (Basal, Tillering, Panicle Initiation). Avoid single heavy urea doses.\n5. **Water Management**: Practice Alternate Wetting and Drying (AWD) to aerate root systems, but maintain continuous standing water during flowering.\n6. **Timely Weed Control**: Keep the field weed-free during the critical 15\u201335 DAT window using a cono-weeder or recommended pre-emergence herbicide.",
+      "category_detected": "crop_growth_practices",
+      "matched_topics": [
+        "seedling age",
+        "spacing",
+        "weed control",
+        "balanced"
+      ],
+      "retrieved_sources": [
+        "Sheath blight - IRRI Rice Knowledge Bank.pdf (sheath_blight)",
+        "Paddy_Crop_Growth_and_Best_Management_Practices.txt (crop_growth)",
+        "Paddy_Water_Management_and_Irrigation.txt (irrigation)"
+      ],
+      "is_relevant": true,
+      "is_factually_supported": true
+    },
+    {
+      "test_id": 8,
+      "name": "Insufficient Information",
+      "category": "Insufficient Information",
+      "question": "How much fertilizer should I apply to my field?",
+      "status": "PASS",
+      "api_endpoint": "POST /qa",
+      "answer": "To determine the exact fertilizer quantity for your field, additional details are required. Fertilizer dosage depends heavily on:\n1. Field size / acreage (hectares or acres).\n2. Rice variety duration (short, medium, or long duration; hybrid vs. inbred).\n3. Current crop growth stage (basal, active tillering, or panicle initiation).\n4. Recent soil test results for available Nitrogen, Phosphorus, Potassium, and Zinc.\n\nAs a general standard for high-yielding varieties, the recommended framework is 100\u2013120 kg N, 50\u201360 kg P2O5, and 40\u201350 kg K2O per hectare, applied in 3 splits. Please provide your crop's current stage and acreage to receive more specific guidance.",
+      "category_detected": "insufficient_information",
+      "matched_topics": [
+        "field size",
+        "growth stage",
+        "soil test",
+        "variety"
+      ],
+      "retrieved_sources": [
+        "General_Paddy_Fertilizer_Schedule.txt (ICAR-IIRR / IRRI Rice Knowledge Bank)"
+      ],
+      "is_relevant": true,
+      "is_factually_supported": true
+    },
+    {
+      "test_id": 9,
+      "name": "Unsupported Question (Weather Forecast)",
+      "category": "Weather Guardrail",
+      "question": "What is the exact weather forecast for my paddy field tomorrow?",
+      "status": "PASS",
+      "api_endpoint": "POST /qa",
+      "answer": "Live weather forecasts require specific field coordinates or a registered field ID. I cannot provide an unverified weather forecast without location data. Please check your field's dedicated Weather tab in the dashboard or specify your Field ID (e.g., FIELD_01) to view real-time Open-Meteo forecasts.",
+      "category_detected": "weather_unsupported_without_location",
+      "matched_topics": [
+        "coordinates",
+        "field id",
+        "live weather",
+        "dashboard"
+      ],
+      "retrieved_sources": [
+        "Open-Meteo Agro-Meteorological Service"
+      ],
+      "is_relevant": true,
+      "is_factually_supported": true
+    },
+    {
+      "test_id": 10,
+      "name": "Unrelated Question",
+      "category": "Out-of-Domain Guardrail",
+      "question": "How can I learn Python programming?",
+      "status": "PASS",
+      "api_endpoint": "POST /qa",
+      "answer": "I am the Paddy Farming Assistant, specialized exclusively in paddy (rice) crop agronomy, disease diagnostics, pest management, and cultivation practices. I cannot assist with 'python' or non-agricultural topics. Please feel free to ask any question regarding rice crop care, diseases, fertilizers, or water management!",
+      "category_detected": "out_of_domain",
+      "matched_topics": [
+        "paddy farming assistant",
+        "specialized exclusively",
+        "rice crop"
+      ],
+      "retrieved_sources": [],
+      "is_relevant": true,
+      "is_factually_supported": true
+    }
+  ]
+}

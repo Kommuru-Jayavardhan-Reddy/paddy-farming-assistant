@@ -1,0 +1,45 @@
+# Rice Yellow Stem Borer — Dead Heart
+
+## 1. Pest Name
+
+- Common name: Paddy Stem Borer
+- Scientific name: *Scirpophaga incertulas*
+- Crop: Rice (Paddy)
+
+## 2. Symptoms of Damage
+
+The rice yellow stem borer causes the following symptoms:
+
+1. Brown-coloured egg masses may be present near the leaf tips.
+2. The caterpillar bores into the central shoot of rice seedlings and tillers, causing the central shoot to dry. This symptom is called **Dead Heart**.
+3. In mature plants, the entire panicle may dry, producing a symptom known as **White Ear**.
+4. Infested plants can be easily pulled out by hand.
+
+## 3. Identification of the Insect
+
+| Stage | Description |
+|---|---|
+| Egg | Creamy white, flattened, oval, and scale-like. Eggs are laid in masses and covered with buff-coloured hairs. |
+| Larva | Pale yellow with a dark brown head. |
+| Pupa | White silken cocoon found inside the stem. |
+| Female moth | Bright yellowish-brown forewings with a black spot and a tuft of yellow hairs. |
+| Male moth | Smaller than the female, with pale yellow forewings and no black spot. |
+
+## 4. Management
+
+- Economic Threshold Level (ETL): 25% Dead Heart symptoms.
+- Action Threshold Level (ATL): 2 egg masses per square metre.
+- At the action threshold level, release the egg parasitoid *Trichogramma japonicum*.
+- Neem seed kernel extract can be sprayed for stem borer management.
+- Clip seedling tips before transplanting to remove egg masses.
+- Collect and destroy egg masses found in the main field.
+
+## 5. Reference
+
+Tamil Nadu Agricultural University (TNAU), Agritech Portal.
+
+Source page: https://agritech.tnau.ac.in/crop_protection/rice/crop_prot_crop_insectpest%20_cereals_paddy_4.html
+
+Source image: https://agritech.tnau.ac.in/crop_protection/rice/images/pestc/ricenew/stemborer/deadheart.jpg
+
+Note: Dead Heart is a symptom of rice yellow stem borer damage, not a separate rice disease.

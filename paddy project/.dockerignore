@@ -1,0 +1,51 @@
+# Git, virtualenvs, frontend, backups, and dev scratch
+.git/
+venv/
+**/venv/
+frotend/
+backups/
+backups_*/
+database_backups/
+results/
+scratch/
+test_gps_images/
+*.log
+*.dump
+*.sql
+
+# Secrets and local environment files
+.env
+.env.*
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Python caches & backend dev/test files
+__pycache__/
+**/__pycache__/
+*.py[cod]
+backend/tmp_mpl/
+backend/backups/
+backend/scratch/
+backend/tests/
+backend/test_*.py
+backend/verify_*.py
+backend/cleanup_*.py
+backend/check_*.py
+backend/*.json
+advisory/logs/
+advisory/*.json
+advisory/*.md
+
+# Non-runtime training datasets, intermediate checkpoints, and research artifacts
+AI_model/Dataset_Split/
+AI_model/gps/
+AI_model/Modal/
+AI_model/research_visualizations/
+AI_model/step_1_to_4/code_1_to_4/
+AI_model/step_1_to_4/models/ml/
+AI_model/step_1_to_4/models/dl/efficientnet_b4_setup_v1.pth
+AI_model/step_1_to_4/TTA/
+AI_model/step_5_to_10/Step 8/
+AI_model/step_5_to_10/Step 9/
+AI_model/step_5_to_10/Step 10/code_10/

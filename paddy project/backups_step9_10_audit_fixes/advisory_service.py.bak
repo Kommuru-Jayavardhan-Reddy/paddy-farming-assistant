@@ -1,0 +1,368 @@
+"""
+Paddy Farming Assistant - Agricultural Advisory Service (Step 9)
+Generates structured disease advisories from model predictions.
+Integrates directly with the ChromaDB Knowledge Base while adhering to strict
+uncertainty thresholds and safe agricultural practices.
+"""
+
+import logging
+from typing import Dict, Any, List, Optional, Union
+from pathlib import Path
+
+from app import config
+from app.services.prediction import get_prediction_for_advisory
+from app.services.knowledge_base import (
+    KnowledgeBaseService,
+    retrieve_disease_knowledge,
+    normalize_disease_name,
+    DISEASE_DISPLAY_NAMES,
+)
+
+logger = logging.getLogger(__name__)
+
+CONFIDENCE_CERTAINTY_THRESHOLD = 0.70  # 70% certainty threshold per Phase 2 specifications
+
+
+class AdvisoryService:
+    """
+    Dedicated service for generating agronomic disease advisories
+    grounded strictly in the authoritative IRRI/ICAR knowledge base.
+    """
+
+    _instance: Optional["AdvisoryService"] = None
+
+    @classmethod
+    def get_instance(cls) -> "AdvisoryService":
+        if cls._instance is None:
+            cls._instance = cls()
+        return cls._instance
+
+    def generate_advisory(
+        self,
+        prediction_input: Union[Dict[str, Any], bytes, str, Path],
+        top_k: int = 3,
+    ) -> Dict[str, Any]:
+        """
+        Generates an agronomic disease advisory from a prediction dictionary,
+        prediction ID, or image input.
+
+        Args:
+            prediction_input: Prediction dictionary (with disease and confidence) or image bytes.
+            top_k: Number of knowledge chunks to retrieve.
+
+        Returns:
+            Dict containing structured advisory, precautions, prevention, treatment,
+            confidence rating, and source citations.
+        """
+        # 1. Resolve prediction details using existing Step 7 integration helper
+        pred = get_prediction_for_advisory(prediction_input)
+        raw_disease = pred.get("disease_name") or pred.get("disease") or "unknown"
+        canonical_disease = normalize_disease_name(raw_disease)
+        confidence = float(pred.get("confidence", 0.0))
+        top_3 = pred.get("top_3_predictions", [])
+        is_healthy = bool(pred.get("is_healthy", canonical_disease == "normal"))
+
+        display_name = DISEASE_DISPLAY_NAMES.get(canonical_disease, raw_disease.replace("_", " ").title())
+        conf_percentage = round(confidence * 100.0, 1)
+
+        # 2. Retrieve authoritative disease knowledge
+        kb_result = retrieve_disease_knowledge(
+            question=f"What are the symptoms, prevention, and treatment for {display_name}?",
+            disease_name=canonical_disease,
+            top_k=top_k,
+        )
+        chunks = kb_result.get("chunks", [])
+
+        # 3. Determine Certainty and Confidence Status
+        is_low_confidence = confidence < CONFIDENCE_CERTAINTY_THRESHOLD
+        is_leaf_smut = canonical_disease == "leaf_smut"
+
+        uncertainty_warning: Optional[str] = None
+        if is_low_confidence:
+            uncertainty_warning = (
+                f"Prediction confidence is {conf_percentage}%, which is below the 70% certainty threshold. "
+                "Because the diagnosis is uncertain, definitive chemical treatments must NOT be applied immediately. "
+                "Monitor the field closely for additional symptoms, review the alternative diagnoses below, "
+                "or consult a local agricultural extension officer (AEO/KVK) before chemical intervention."
+            )
+
+        special_class_notice: Optional[str] = None
+        if is_leaf_smut:
+            special_class_notice = (
+                "Notice regarding False Smut (Leaf Smut): This prediction carries inherent uncertainty "
+                "because the underlying AI model has limited supporting validation data for this specific class. "
+                "Carefully examine panicles in the field for characteristic velvety orange or greenish-black "
+                "smut balls on individual grains before taking action."
+            )
+
+        # 4. Handle "normal" (Healthy Rice Leaf) Class
+        if canonical_disease == "normal" or is_healthy:
+            return {
+                "status": "success",
+                "diagnosis_status": "No disease detected",
+                "disease": "normal",
+                "disease_name": display_name,
+                "confidence": confidence,
+                "confidence_percentage": conf_percentage,
+                "is_healthy": True,
+                "low_confidence": is_low_confidence,
+                "warning": uncertainty_warning,
+                "top_3_predictions": top_3,
+                "summary": (
+                    "No disease detected. The leaf specimen exhibits healthy, normal characteristics with uniform green "
+                    "pigmentation and absence of lesions, spots, or abnormal curling."
+                ),
+                "precautions": [
+                    "No chemical fungicide or pesticide treatments are required or recommended for healthy rice leaves.",
+                    "Do not apply synthetic plant protection chemicals merely because a crop looks green.",
+                ],
+                "prevention_and_crop_care": [
+                    "Maintain balanced N-P-K fertilization according to crop growth stage (avoid single heavy urea doses).",
+                    "Practice Alternate Wetting and Drying (AWD) water management to aerate the root zone and prevent soil toxicity.",
+                    "Conduct routine weekly field scouting to detect early signs of pest or fungal infection before threshold levels.",
+                ],
+                "treatment_recommendations": "No chemical treatment recommended for healthy rice plants.",
+                "sources_consulted": [
+                    {
+                        "source_file": c.get("source_file"),
+                        "disease": c.get("disease"),
+                        "chunk_id": c.get("chunk_id"),
+                        "similarity": c.get("similarity_score"),
+                    }
+                    for c in chunks
+                ],
+                "disclaimer": "Agricultural advisory generated based on official IRRI/ICAR documentation.",
+            }
+
+        # 5. Extract precautions, prevention, and treatment for diseased classes
+        # Synthesize verified recommendations directly from source chunks
+        combined_text = "\n".join([c.get("text", "") for c in chunks])
+
+        precautions: List[str] = []
+        prevention: List[str] = []
+        treatment: List[str] = []
+
+        # Parse grounded bullet points based on disease
+        if canonical_disease == "blast":
+            precautions = [
+                "Avoid excessive application of nitrogen fertilizer; apply nitrogen in split doses.",
+                "Flood the field as soon as possible after leaf blast infection to reduce disease severity.",
+                "Avoid water stress, drought stress, and rapid drying of the field during tillering.",
+            ]
+            prevention = [
+                "Plant blast-resistant rice varieties recommended for your agro-climatic zone.",
+                "Apply calcium silicate slag in silicon-deficient soils to strengthen leaf epidermal cells against fungal penetration.",
+                "Maintain uniform standing water of 2–5 cm during vegetative growth to mitigate blast spread.",
+            ]
+            treatment = [
+                "If blast incidence exceeds threshold, apply recommended systemic fungicides such as Tricyclazole 75 WP (0.6 g/L) or Isoprothiolane 40 EC as per official agricultural guidelines.",
+                "Ensure proper spray volume and coverage on both upper and lower leaf surfaces.",
+            ]
+
+        elif canonical_disease == "bacterial_leaf_blight":
+            precautions = [
+                "Avoid high nitrogen fertilization; excess nitrogen drastically increases plant susceptibility.",
+                "Avoid deep flooding in nurseries and production fields.",
+                "Ensure clean, pathogen-free irrigation water and avoid field-to-field flood irrigation from infected plots.",
+            ]
+            prevention = [
+                "Plant proven resistant rice varieties (the most efficient, reliable, and cheapest control method).",
+                "Practice proper seedbed sanitation and ensure seedlings are healthy before transplanting.",
+                "Plow under infected crop residues and stubbles thoroughly after harvest.",
+            ]
+            treatment = [
+                "Drain standing water from the field for 2–3 days to reduce relative humidity in the crop canopy.",
+                "Avoid clipping seedling leaves prior to transplanting if bacterial blight is present in the nursery.",
+                "Consult local agricultural extension for authorized bactericide formulations if severe wilting occurs.",
+            ]
+
+        elif canonical_disease == "bacterial_leaf_streak":
+            precautions = [
+                "Avoid excessive nitrogen application; balanced potassium nutrition helps reduce disease severity.",
+                "Maintain good field drainage during stormy or windy weather to avoid mechanical wound entry.",
+            ]
+            prevention = [
+                "Treat seeds with hot water (53°C–54°C for 10–12 minutes) before sowing to eliminate seed-borne bacteria.",
+                "Use certified disease-free seeds and plant resistant rice cultivars.",
+            ]
+            treatment = [
+                "Ensure field drainage to reduce micro-climate humidity.",
+                "Copper-based bactericides may be applied at early detection if recommended by local state agriculture extension.",
+            ]
+
+        elif canonical_disease == "brown_spot":
+            precautions = [
+                "Address underlying soil fertility issues, particularly potassium, manganese, and silica deficiencies.",
+                "Avoid drought stress and poor drainage conditions.",
+            ]
+            prevention = [
+                "Treat seeds with hot water (53°C–54°C) or recommended seed-dressing fungicides (Thiram/Carbendazim 2g/kg) to eliminate seed-borne inoculum.",
+                "Apply balanced N-P-K fertilizers along with calcium silicate slag in silicon-deficient soils.",
+            ]
+            treatment = [
+                "Top-dress with recommended potassium (MOP) to enhance plant disease resistance.",
+                "Apply recommended foliar fungicides (e.g., Mancozeb or Propiconazole) at booting and panicle emergence if severe.",
+            ]
+
+        elif canonical_disease == "dead_heart":  # Stem Borer
+            precautions = [
+                "Regularly scout the field for female moths and egg masses on leaf tips.",
+                "Clip seedling leaf tips before transplanting to destroy stem borer egg masses.",
+            ]
+            prevention = [
+                "Install pheromone traps (5–8 traps/ha) for monitoring and mass trapping male moths.",
+                "Encourage natural biological control agents such as egg parasitoids (*Trichogramma japonicum*).",
+                "Plow and flood the field after harvest to destroy diapausing larvae inside stubble.",
+            ]
+            treatment = [
+                "Observe Economic Threshold Level (ETL): 25% dead hearts at vegetative stage or 10% whiteheads at reproductive stage, or 1 egg mass/m².",
+                "If ETL is reached, apply recommended insecticides (e.g., Chlorantraniliprole 0.4G or Cartap Hydrochloride 4G) as prescribed by local extension.",
+            ]
+
+        elif canonical_disease == "sheath_blight":
+            precautions = [
+                "Avoid high planting density; maintain standard spacing (20x15 cm) for proper air circulation.",
+                "Avoid excessive nitrogen fertilizer application which creates dense, humid micro-canopies.",
+            ]
+            prevention = [
+                "Sanitize field bunds and destroy wild host grass weeds (*Echinochloa*, *Cyperus*).",
+                "Drain the field periodically (AWD) to dry out the lower leaf sheaths.",
+            ]
+            treatment = [
+                "If infection spreads to upper leaf sheaths, apply recommended fungicides such as Hexaconazole 5 EC, Validamycin 3L, or Azoxystrobin as per agricultural recommendations.",
+                "Direct the spray toward the lower stem base and leaf sheaths where lesions and sclerotia form.",
+            ]
+
+        elif canonical_disease == "tungro":
+            precautions = [
+                "Tungro is transmitted by Green Leafhoppers (GLH); management must focus strictly on vector control.",
+                "Avoid overlapping planting dates in adjacent fields; practice synchronous community planting.",
+            ]
+            prevention = [
+                "Grow tungro-resistant or leafhopper-resistant rice varieties.",
+                "Plow under rice stubbles immediately after harvest to destroy virus reservoirs and vector breeding sites.",
+            ]
+            treatment = [
+                "Monitor Green Leafhopper population; if leafhoppers exceed ETL (1 GLH/tiller in vegetative stage), apply recommended vector control insecticides.",
+                "Remove and bury severely infected yellowed hills to prevent secondary virus spread.",
+            ]
+
+        elif canonical_disease == "leaf_smut":  # False Smut
+            precautions = [
+                "Avoid excessive nitrogen top-dressing at booting and heading stages.",
+                "Practice Alternate Wetting and Drying (AWD) rather than continuous deep flooding.",
+            ]
+            prevention = [
+                "Soak seeds in water at 52°C for 10 minutes prior to nursery sowing.",
+                "Use certified disease-free seeds and clean harvest machinery thoroughly.",
+            ]
+            treatment = [
+                "If history of false smut exists, apply protective copper oxychloride or propiconazole sprays at the late booting to early heading stage.",
+                "Note: Chemical sprays applied after smut balls are visible on mature panicles are ineffective.",
+            ]
+
+        elif canonical_disease == "leaf_scald":
+            precautions = [
+                "Avoid high nitrogen applications; ensure balanced N-P-K fertilization.",
+                "Remove grassy weed hosts along bunds and irrigation channels.",
+            ]
+            prevention = [
+                "Use certified clean seeds; treat seeds with hot water or recommended fungicides before sowing.",
+                "Maintain clean field channels to prevent water stagnation.",
+            ]
+            treatment = [
+                "Apply recommended foliar fungicides if lesions advance toward the flag leaf during the heading phase.",
+            ]
+
+        elif canonical_disease == "hispa":
+            precautions = [
+                "Clip shoot tips of seedlings before transplanting to remove hispa eggs laid in leaf tissues.",
+                "Avoid excessive nitrogen fertilization which produces succulent leaves favored by beetles.",
+            ]
+            prevention = [
+                "Use sweep nets in nurseries and early planted fields to mechanically capture and destroy adult hispa beetles.",
+                "Maintain weed-free field bunds.",
+            ]
+            treatment = [
+                "Apply recommended contact or systemic insecticides if hispa adults exceed economic injury levels (1 adult beetle/hill or >2 damaged leaves/hill).",
+            ]
+
+        elif canonical_disease == "downy_mildew":
+            precautions = [
+                "Avoid planting in low-lying fields prone to prolonged stagnant water flooding during seedling stage.",
+                "Ensure proper surface drainage in nursery beds.",
+            ]
+            prevention = [
+                "Use certified seeds free of oospores.",
+                "Treat seeds with Metalaxyl before sowing in fields with known downy mildew history.",
+            ]
+            treatment = [
+                "Improve field drainage immediately to remove standing water.",
+                "Rogue out and destroy severely stunted and distorted seedlings.",
+            ]
+
+        else:
+            precautions = [
+                "Monitor the field regularly for symptom progression.",
+                "Avoid unnecessary prophylactic chemical spraying.",
+            ]
+            prevention = [
+                "Practice balanced N-P-K fertilization and good field sanitation.",
+                "Plant certified, disease-resistant rice varieties.",
+            ]
+            treatment = [
+                "Consult local agricultural extension (AEO/KVK) for positive diagnosis before applying chemicals.",
+            ]
+
+        # 6. Override definitive chemical treatment if confidence is low
+        treatment_text = " ".join(treatment)
+        if is_low_confidence:
+            treatment_text = (
+                f"[Uncertain Prediction Warning]: Model confidence is {conf_percentage}% (< 70%). "
+                "Definitive chemical treatment is NOT recommended at this time. "
+                "Confirm symptoms in the field, check alternative diagnoses, and consult an extension officer."
+            )
+
+        return {
+            "status": "success",
+            "diagnosis_status": "Disease detected",
+            "disease": canonical_disease,
+            "disease_name": display_name,
+            "confidence": confidence,
+            "confidence_percentage": conf_percentage,
+            "is_healthy": False,
+            "low_confidence": is_low_confidence,
+            "warning": uncertainty_warning,
+            "special_notice": special_class_notice,
+            "top_3_predictions": top_3,
+            "summary": (
+                f"Specimen diagnosed as {display_name} with {conf_percentage}% confidence. "
+                f"{special_class_notice or ''}"
+            ).strip(),
+            "precautions": precautions,
+            "prevention": prevention,
+            "treatment_recommendations": treatment_text,
+            "sources_consulted": [
+                {
+                    "source_file": c.get("source_file"),
+                    "disease": c.get("disease"),
+                    "chunk_id": c.get("chunk_id"),
+                    "similarity": c.get("similarity_score"),
+                }
+                for c in chunks
+            ],
+            "disclaimer": "Agricultural advisory generated based on official IRRI/ICAR documentation. Do not apply unverified chemical dosages.",
+        }
+
+
+# Global helper function
+def get_disease_advisory(
+    prediction_input: Union[Dict[str, Any], bytes, str, Path],
+    top_k: int = 3,
+) -> Dict[str, Any]:
+    """
+    Step 9 Helper: Accepts prediction output or leaf image and returns
+    a fully structured, grounded disease advisory.
+    """
+    service = AdvisoryService.get_instance()
+    return service.generate_advisory(prediction_input, top_k=top_k)

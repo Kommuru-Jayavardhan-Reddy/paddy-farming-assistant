@@ -1,0 +1,40 @@
+{
+    "step": "Step 7",
+    "status": "COMPLETED",
+    "total_checks": 27,
+    "passed": 27,
+    "failed": 0,
+    "checkpoint": {
+        "epoch": 11,
+        "best_val_accuracy": 0.8046875
+    },
+    "checks": {
+        "dataset_640": true,
+        "image_640x1792": true,
+        "train_512": true,
+        "val_128": true,
+        "satellite_58x10x3": true,
+        "image_no_nan": true,
+        "image_no_inf": true,
+        "satellite_no_nan": true,
+        "satellite_no_inf": true,
+        "no_train_val_overlap": true,
+        "11_classes": true,
+        "58_unique_embedding_indices": true,
+        "embedding_index_range": true,
+        "expanded_640x10x3": true,
+        "logits_2x11": true,
+        "attention_2x1x10": true,
+        "attention_sums_to_1": true,
+        "accuracy_at_least_80": true,
+        "architecture_0": true,
+        "architecture_1": true,
+        "architecture_2": true,
+        "architecture_3": true,
+        "architecture_4": true,
+        "architecture_5": true,
+        "architecture_6": true,
+        "architecture_7": true,
+        "architecture_8": true
+    }
+}

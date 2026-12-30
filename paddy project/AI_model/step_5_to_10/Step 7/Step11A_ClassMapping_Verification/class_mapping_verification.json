@@ -1,0 +1,288 @@
+{
+  "step": "11A Class Mapping Verification",
+  "dataset_path": "/content/drive/MyDrive/final year project/Real_world_test/Step 7/step7I_final_11class_multimodal_dataset.csv",
+  "dataset_shape": [
+    640,
+    23
+  ],
+  "label_column": "label_11class",
+  "observed_unique_label_count": 11,
+  "unique_label_values": [
+    "0",
+    "1",
+    "10",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "mapping_files_found": [
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/step7I_final_11class_mapping.txt",
+    "/content/drive/MyDrive/final year project/results/STEP_3D_XGBoost_class_mapping.json"
+  ],
+  "efficientnet_checkpoint_candidates": [
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Phase1_ImageOnly/step7_phase1_exact_protocol_best.pth",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Phase2_FrozenImage/step7_phase2_frozen_image_best.pth",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7J_Phase1_Training/step7J_phase1_cross_attention_best.pth",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7J_Phase1_Training/step7J_phase1_cross_attention_final.pth",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7N_Temporal_CrossAttention/step7N_phase2_temporal_cross_attention_best.pth",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7N_Temporal_CrossAttention/step7N_phase2_temporal_cross_attention_final.pth",
+    "/content/drive/MyDrive/final year project/models/dl/efficientnet_b4_phaseA_best.pth",
+    "/content/drive/MyDrive/final year project/models/dl/efficientnet_b4_phaseB_best.pth",
+    "/content/drive/MyDrive/final year project/models/dl/efficientnet_b4_phaseC_best.pth",
+    "/content/drive/MyDrive/final year project/models/dl/efficientnet_b4_setup_v1.pth"
+  ],
+  "metadata_files_scanned": [
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 10/A1_ImageOnly_vs_ImageSatellite/image_only_classification_report.txt",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 10/A1_ImageOnly_vs_ImageSatellite/image_only_history.csv",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 10/A1_ImageOnly_vs_ImageSatellite/image_satellite_classification_report.txt",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 10/A1_ImageOnly_vs_ImageSatellite/image_satellite_history.csv",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 10/A2_CrossAttention_vs_Concatenation/cross_attention_history.csv",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 10/A2_CrossAttention_vs_Concatenation/simple_concatenation_history.csv",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 10/A3_LSTM_vs_BiLSTM/bilstm_history.csv",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 10/A3_LSTM_vs_BiLSTM/lstm_history.csv",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 10/A4_Label_Smoothing/A4_label_smoothing_comparison.csv",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 10/A4_Label_Smoothing/with_label_smoothing_history.csv",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 10/A4_Label_Smoothing/without_label_smoothing_history.csv",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 10/A5_Satellite_Indices/ndvi_ndre_gndvi_history.csv",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 10/A5_Satellite_Indices/ndvi_only_history.csv",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Phase1_ImageOnly/step7_phase1_exact_protocol_history.json",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Phase2_FrozenImage/step7_phase2_history.json",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7J_Phase1_Training/step7J_phase1_training_history.csv",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7J_Phase1_Training/step7J_phase1_training_report.txt",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7K_Improved_Training/step7K_training_history.csv",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7L_Accuracy_Focus_V3/step7L_accuracy_focus_v3_classification_report.txt",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7L_Accuracy_Focus_V3/step7L_accuracy_focus_v3_training_history.csv",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7L_Controlled_81/step7L_controlled_classification_report.txt",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7L_Controlled_81/step7L_controlled_final_training_report.txt",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7L_Controlled_81/step7L_controlled_training_history.csv",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7L_Controlled_81_V2/step7L_controlled_v2_classification_report.txt",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7L_Controlled_81_V2/step7L_controlled_v2_final_training_report.txt",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7L_Controlled_81_V2/step7L_controlled_v2_training_history.csv",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7L_Temporal_CrossAttention/step7L_classification_report.txt",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7L_Temporal_CrossAttention/step7L_final_training_report.txt",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7L_Temporal_CrossAttention/step7L_training_history.csv",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7L_Temporal_CrossAttention_Improved/step7L_improved_classification_report.txt",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7L_Temporal_CrossAttention_Improved/step7L_improved_final_training_report.txt",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7L_Temporal_CrossAttention_Improved/step7L_improved_training_history.csv",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7L_V3_Gated_CrossAttention/step7L_V3_classification_report.txt",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7L_V3_Gated_CrossAttention/step7L_V3_history.csv",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7M_Regularized_Ensemble/step7M_classification_report.txt",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7N_Temporal_CrossAttention/step7N_training_history.json",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7N_V2_Balanced/step7N_V2_training_history.json",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step9_Final_Controlled_Evaluation/step9_controlled_classwise_metrics.csv",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step9_Final_Controlled_Evaluation/step9_controlled_top_misclassification_pairs.csv",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/step7F_disease_label_verification.txt",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/step7H_architecture_configuration_report.txt",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/step7I_final_11class_mapping.txt",
+    "/content/drive/MyDrive/final year project/Real_world_test/Step 7/step7I_final_11class_multimodal_dataset.csv",
+    "/content/drive/MyDrive/final year project/results/STEP_3A_classical_ml_libraries_check.txt",
+    "/content/drive/MyDrive/final year project/results/STEP_3D_XGBoost_class_mapping.json",
+    "/content/drive/MyDrive/final year project/results/STEP_3D_XGBoost_classification_report.txt",
+    "/content/drive/MyDrive/final year project/results/STEP_3D_XGBoost_training_history.csv",
+    "/content/drive/MyDrive/final year project/results/STEP_3D_XGBoost_training_history_v2.csv",
+    "/content/drive/MyDrive/final year project/results/STEP_4A_EfficientNet_B4_Setup.txt",
+    "/content/drive/MyDrive/final year project/results/STEP_4A_EfficientNet_B4_metadata.json",
+    "/content/drive/MyDrive/final year project/results/STEP_4B_EfficientNet_B4_PhaseA_History.csv",
+    "/content/drive/MyDrive/final year project/results/STEP_4B_EfficientNet_B4_PhaseA_Metadata.json",
+    "/content/drive/MyDrive/final year project/results/STEP_4B_EfficientNet_B4_PhaseA_Report.txt",
+    "/content/drive/MyDrive/final year project/results/STEP_4C_EfficientNet_B4_PhaseB_History.csv",
+    "/content/drive/MyDrive/final year project/results/STEP_4C_EfficientNet_B4_PhaseB_Metadata.json",
+    "/content/drive/MyDrive/final year project/results/STEP_4C_EfficientNet_B4_PhaseB_Report.txt",
+    "/content/drive/MyDrive/final year project/results/STEP_4D_EfficientNet_B4_PhaseC_History.csv",
+    "/content/drive/MyDrive/final year project/results/STEP_4D_EfficientNet_B4_PhaseC_Metadata.json",
+    "/content/drive/MyDrive/final year project/results/STEP_4E_TTA_Classification_Report.txt",
+    "/content/drive/MyDrive/final year project/results/STEP_4E_Test_Classification_Report.txt",
+    "/content/drive/MyDrive/final year project/results/Step_1A_Class_Distribution.csv",
+    "/content/drive/MyDrive/final year project/results/Step_1B_Class_Integrity.csv",
+    "/content/drive/MyDrive/final year project/results/Step_1D_Class_Count_Verification.csv"
+  ],
+  "removed_class_terms_found_in_metadata": [
+    {
+      "file": "/content/drive/MyDrive/final year project/Real_world_test/Step 10/A1_ImageOnly_vs_ImageSatellite/image_only_classification_report.txt",
+      "terms_found": [
+        "leaf_scald"
+      ]
+    },
+    {
+      "file": "/content/drive/MyDrive/final year project/Real_world_test/Step 10/A1_ImageOnly_vs_ImageSatellite/image_satellite_classification_report.txt",
+      "terms_found": [
+        "leaf_scald"
+      ]
+    },
+    {
+      "file": "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7L_Accuracy_Focus_V3/step7L_accuracy_focus_v3_classification_report.txt",
+      "terms_found": [
+        "leaf_scald"
+      ]
+    },
+    {
+      "file": "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7L_Controlled_81/step7L_controlled_classification_report.txt",
+      "terms_found": [
+        "leaf_scald"
+      ]
+    },
+    {
+      "file": "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7L_Controlled_81/step7L_controlled_final_training_report.txt",
+      "terms_found": [
+        "normal"
+      ]
+    },
+    {
+      "file": "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7L_Controlled_81_V2/step7L_controlled_v2_classification_report.txt",
+      "terms_found": [
+        "leaf_scald"
+      ]
+    },
+    {
+      "file": "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7L_Temporal_CrossAttention/step7L_classification_report.txt",
+      "terms_found": [
+        "leaf_scald"
+      ]
+    },
+    {
+      "file": "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7L_Temporal_CrossAttention_Improved/step7L_improved_classification_report.txt",
+      "terms_found": [
+        "leaf_scald"
+      ]
+    },
+    {
+      "file": "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7L_Temporal_CrossAttention_Improved/step7L_improved_final_training_report.txt",
+      "terms_found": [
+        "normal"
+      ]
+    },
+    {
+      "file": "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7L_V3_Gated_CrossAttention/step7L_V3_classification_report.txt",
+      "terms_found": [
+        "leaf_scald"
+      ]
+    },
+    {
+      "file": "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step7M_Regularized_Ensemble/step7M_classification_report.txt",
+      "terms_found": [
+        "leaf_scald"
+      ]
+    },
+    {
+      "file": "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step9_Final_Controlled_Evaluation/step9_controlled_classwise_metrics.csv",
+      "terms_found": [
+        "leaf_scald"
+      ]
+    },
+    {
+      "file": "/content/drive/MyDrive/final year project/Real_world_test/Step 7/Step9_Final_Controlled_Evaluation/step9_controlled_top_misclassification_pairs.csv",
+      "terms_found": [
+        "leaf_scald"
+      ]
+    },
+    {
+      "file": "/content/drive/MyDrive/final year project/Real_world_test/Step 7/step7F_disease_label_verification.txt",
+      "terms_found": [
+        "normal",
+        "leaf_scald"
+      ]
+    },
+    {
+      "file": "/content/drive/MyDrive/final year project/Real_world_test/Step 7/step7H_architecture_configuration_report.txt",
+      "terms_found": [
+        "normal",
+        "leaf_scald"
+      ]
+    },
+    {
+      "file": "/content/drive/MyDrive/final year project/Real_world_test/Step 7/step7I_final_11class_mapping.txt",
+      "terms_found": [
+        "leaf_scald"
+      ]
+    },
+    {
+      "file": "/content/drive/MyDrive/final year project/Real_world_test/Step 7/step7I_final_11class_multimodal_dataset.csv",
+      "terms_found": [
+        "leaf_scald"
+      ]
+    },
+    {
+      "file": "/content/drive/MyDrive/final year project/results/STEP_3D_XGBoost_class_mapping.json",
+      "terms_found": [
+        "normal",
+        "leaf_scald"
+      ]
+    },
+    {
+      "file": "/content/drive/MyDrive/final year project/results/STEP_3D_XGBoost_classification_report.txt",
+      "terms_found": [
+        "normal",
+        "leaf_scald"
+      ]
+    },
+    {
+      "file": "/content/drive/MyDrive/final year project/results/STEP_4A_EfficientNet_B4_metadata.json",
+      "terms_found": [
+        "normal",
+        "leaf_scald"
+      ]
+    },
+    {
+      "file": "/content/drive/MyDrive/final year project/results/STEP_4B_EfficientNet_B4_PhaseA_Metadata.json",
+      "terms_found": [
+        "normal",
+        "leaf_scald"
+      ]
+    },
+    {
+      "file": "/content/drive/MyDrive/final year project/results/STEP_4C_EfficientNet_B4_PhaseB_Metadata.json",
+      "terms_found": [
+        "normal",
+        "leaf_scald"
+      ]
+    },
+    {
+      "file": "/content/drive/MyDrive/final year project/results/STEP_4D_EfficientNet_B4_PhaseC_Metadata.json",
+      "terms_found": [
+        "normal",
+        "leaf_scald"
+      ]
+    },
+    {
+      "file": "/content/drive/MyDrive/final year project/results/STEP_4E_TTA_Classification_Report.txt",
+      "terms_found": [
+        "normal",
+        "leaf_scald"
+      ]
+    },
+    {
+      "file": "/content/drive/MyDrive/final year project/results/STEP_4E_Test_Classification_Report.txt",
+      "terms_found": [
+        "normal",
+        "leaf_scald"
+      ]
+    },
+    {
+      "file": "/content/drive/MyDrive/final year project/results/Step_1A_Class_Distribution.csv",
+      "terms_found": [
+        "normal",
+        "leaf_scald"
+      ]
+    },
+    {
+      "file": "/content/drive/MyDrive/final year project/results/Step_1B_Class_Integrity.csv",
+      "terms_found": [
+        "normal",
+        "leaf_scald"
+      ]
+    },
+    {
+      "file": "/content/drive/MyDrive/final year project/results/Step_1D_Class_Count_Verification.csv",
+      "terms_found": [
+        "normal",
+        "leaf_scald"
+      ]
+    }
+  ],
+  "note": "This script performs preliminary file and dataset checks. It does not prove that the original EfficientNet has 13 outputs or that the remaining 11 classes match Step 7 ordering. That requires the original training mapping and model architecture."
+}

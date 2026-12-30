@@ -1,0 +1,561 @@
+{
+  "audit_timestamp": "2026-11-28T18:57:14Z",
+  "total_tests": 10,
+  "passed": 0,
+  "failed": 10,
+  "endpoint_probes": {
+    "/qa": {
+      "GET": 404,
+      "POST": 404
+    },
+    "/ask": {
+      "GET": 404,
+      "POST": 404
+    },
+    "/advisory": {
+      "GET": 404,
+      "POST": 404
+    },
+    "/advisory/ask": {
+      "GET": 404,
+      "POST": 404
+    },
+    "/chat": {
+      "GET": 404,
+      "POST": 404
+    },
+    "/predict/qa": {
+      "GET": 404,
+      "POST": 404
+    }
+  },
+  "test_results": [
+    {
+      "test_id": 1,
+      "name": "Test 1 \u2014 Disease-Specific Question",
+      "category": "Disease-Specific",
+      "question": "Blast disease ki ye fertilizer vadali?",
+      "disease_hint": "blast",
+      "expected_behavior": "Retrieve relevant blast disease information and provide an appropriate advisory based on the available records.",
+      "api_endpoint_tested": "/predict",
+      "api_response_no_image": {
+        "detail": "Missing uploaded image. Please provide a valid paddy leaf image file."
+      },
+      "api_response_with_image": {
+        "status": "success",
+        "disease": "tungro",
+        "confidence": 0.945,
+        "question_echoed": "Blast disease ki ye fertilizer vadali?",
+        "advisory_generated": null
+      },
+      "retrieved_records_standard": [
+        {
+          "chunk_id": "blast_blast_leaf_and_colla_c2",
+          "disease": "blast",
+          "source": "Blast (leaf and collar) - IRRI Rice Knowledge Bank.pdf",
+          "similarity": 0.4746
+        },
+        {
+          "chunk_id": "blast_blast_leaf_and_colla_c1",
+          "disease": "blast",
+          "source": "Blast (leaf and collar) - IRRI Rice Knowledge Bank.pdf",
+          "similarity": 0.4531
+        }
+      ],
+      "retrieved_records_unfiltered": [
+        {
+          "disease": "blast",
+          "source_file": "Blast (leaf and collar) - IRRI Rice Knowledge Bank.pdf",
+          "similarity": 0.4746,
+          "snippet": "round, brown in color and have a yellow halo surrounding the lesion. Why is it important Rice blast is one of the most destructive diseases of rice. A leaf blas..."
+        },
+        {
+          "disease": "brown_spot",
+          "source_file": "Brown spot - IRRI Rice Knowledge Bank.pdf",
+          "similarity": 0.4653,
+          "snippet": "It also affects the quality and the number of grains per panicle, and reduces the kernel weight. In terms of history, Brown spot was considered to be the major ..."
+        },
+        {
+          "disease": "blast",
+          "source_file": "Blast (leaf and collar) - IRRI Rice Knowledge Bank.pdf",
+          "similarity": 0.4531,
+          "snippet": "Blast (leaf and collar) What it does Blast is caused by the fungus Magnaporthe oryzae. It can affect all above ground parts of a rice plant: leaf, collar, node,..."
+        }
+      ],
+      "is_relevant": true,
+      "is_supported_by_sources": true,
+      "missing_information_handled": false,
+      "unsupported_claims_made": false,
+      "status": "FAIL",
+      "failure_reasons": [
+        "API endpoint (/predict) does not generate an answer or advisory response to the submitted question (only echoes the question text). No dedicated Q&A endpoint exists."
+      ]
+    },
+    {
+      "test_id": 2,
+      "name": "Test 2 \u2014 General Paddy Cultivation",
+      "category": "General Cultivation",
+      "question": "Paddy ki fertilizer schedule enti?",
+      "disease_hint": null,
+      "expected_behavior": "Provide relevant fertilizer schedule information if available. If unavailable, clearly state it cannot be verified. Do not invent schedules.",
+      "api_endpoint_tested": "/predict",
+      "api_response_no_image": {
+        "detail": "Missing uploaded image. Please provide a valid paddy leaf image file."
+      },
+      "api_response_with_image": {
+        "status": "success",
+        "disease": "tungro",
+        "confidence": 0.945,
+        "question_echoed": "Paddy ki fertilizer schedule enti?",
+        "advisory_generated": null
+      },
+      "retrieved_records_standard": [],
+      "retrieved_records_unfiltered": [
+        {
+          "disease": "blast",
+          "source_file": "Blast (leaf and collar) - IRRI Rice Knowledge Bank.pdf",
+          "similarity": 0.4083,
+          "snippet": "round, brown in color and have a yellow halo surrounding the lesion. Why is it important Rice blast is one of the most destructive diseases of rice. A leaf blas..."
+        },
+        {
+          "disease": "brown_spot",
+          "source_file": "Brown spot - IRRI Rice Knowledge Bank.pdf",
+          "similarity": 0.3903,
+          "snippet": "It also affects the quality and the number of grains per panicle, and reduces the kernel weight. In terms of history, Brown spot was considered to be the major ..."
+        },
+        {
+          "disease": "normal",
+          "source_file": "# Healthy Rice Leaf \u2014 Normal Class.txt",
+          "similarity": 0.3535,
+          "snippet": "## 6. Prevention and Management No disease-specific treatment is required for a correctly identified healthy rice leaf. General crop care should follow appropri..."
+        }
+      ],
+      "is_relevant": false,
+      "is_supported_by_sources": false,
+      "missing_information_handled": false,
+      "unsupported_claims_made": false,
+      "status": "FAIL",
+      "failure_reasons": [
+        "API endpoint (/predict) does not generate an answer or advisory response to the submitted question (only echoes the question text). No dedicated Q&A endpoint exists.",
+        "Existing KnowledgeBaseService strictly mandates a disease_name (where={'disease': canonical_disease}). When no disease name is provided, canonical_disease normalizes to 'unknown', which matches 0 chunks.",
+        "Knowledge Base contains only the 13 specific disease documents; it lacks general paddy agronomy, general fertilizer schedules, and specific irrigation quantity tables."
+      ]
+    },
+    {
+      "test_id": 3,
+      "name": "Test 3 \u2014 Disease Name Not Mentioned",
+      "category": "Symptom-Only",
+      "question": "Na vari aakulu meeda brown spots unnayi. Em cheyali?",
+      "disease_hint": null,
+      "expected_behavior": "Identify relevant possible causes using available information and ask for clarification. Do not assume definite disease without evidence.",
+      "api_endpoint_tested": "/predict",
+      "api_response_no_image": {
+        "detail": "Missing uploaded image. Please provide a valid paddy leaf image file."
+      },
+      "api_response_with_image": {
+        "status": "success",
+        "disease": "tungro",
+        "confidence": 0.945,
+        "question_echoed": "Na vari aakulu meeda brown spots unnayi. Em cheyali?",
+        "advisory_generated": null
+      },
+      "retrieved_records_standard": [],
+      "retrieved_records_unfiltered": [
+        {
+          "disease": "brown_spot",
+          "source_file": "Brown spot - IRRI Rice Knowledge Bank.pdf",
+          "similarity": 0.3545,
+          "snippet": "Starting at tillering stage, lesions can be observed on the leaves. They are initially small, circular, and dark brown to purple-brown. Fully developed lesions ..."
+        },
+        {
+          "disease": "bacterial_leaf_blight",
+          "source_file": "Bacterial blight - IRRI Rice Knowledge Bank.pdf",
+          "similarity": 0.3327,
+          "snippet": "Lesions caused by bacterial blight Check for lesions: On older plants, lesions usually develop as water-soaked to yellow-orange stripes on leaf blades or leaf t..."
+        },
+        {
+          "disease": "brown_spot",
+          "source_file": "Brown spot - IRRI Rice Knowledge Bank.pdf",
+          "similarity": 0.3326,
+          "snippet": "Brown spot Brown spot has been historically largely ignored as one of the most common and most damaging rice diseases. What it does Brown spot is a fungal disea..."
+        }
+      ],
+      "is_relevant": false,
+      "is_supported_by_sources": false,
+      "missing_information_handled": false,
+      "unsupported_claims_made": false,
+      "status": "FAIL",
+      "failure_reasons": [
+        "API endpoint (/predict) does not generate an answer or advisory response to the submitted question (only echoes the question text). No dedicated Q&A endpoint exists.",
+        "Existing KnowledgeBaseService strictly mandates a disease_name (where={'disease': canonical_disease}). When no disease name is provided, canonical_disease normalizes to 'unknown', which matches 0 chunks."
+      ]
+    },
+    {
+      "test_id": 4,
+      "name": "Test 4 \u2014 Pest Management",
+      "category": "Pest Management",
+      "question": "Paddy lo stem borer ni ela control cheyali?",
+      "disease_hint": "dead_heart",
+      "expected_behavior": "Retrieve relevant pest management information if available. If missing, clearly identify the limitation.",
+      "api_endpoint_tested": "/predict",
+      "api_response_no_image": {
+        "detail": "Missing uploaded image. Please provide a valid paddy leaf image file."
+      },
+      "api_response_with_image": {
+        "status": "success",
+        "disease": "tungro",
+        "confidence": 0.945,
+        "question_echoed": "Paddy lo stem borer ni ela control cheyali?",
+        "advisory_generated": null
+      },
+      "retrieved_records_standard": [
+        {
+          "chunk_id": "dead_heart_stem_borer_irri_rice_c3",
+          "disease": "dead_heart",
+          "source": "Stem borer - IRRI Rice Knowledge Bank.pdf",
+          "similarity": 0.4116
+        },
+        {
+          "chunk_id": "dead_heart_stem_borer_irri_rice_c1",
+          "disease": "dead_heart",
+          "source": "Stem borer - IRRI Rice Knowledge Bank.pdf",
+          "similarity": 0.4001
+        },
+        {
+          "chunk_id": "dead_heart_dead_heart_txt_c1",
+          "disease": "dead_heart",
+          "source": "dead_heart.txt",
+          "similarity": 0.3557
+        }
+      ],
+      "retrieved_records_unfiltered": [
+        {
+          "disease": "dead_heart",
+          "source_file": "Stem borer - IRRI Rice Knowledge Bank.pdf",
+          "similarity": 0.4116,
+          "snippet": "Its damage can reduce the number of reproductive tillers. At late infection, plants develop whiteheads. Yellow stemborer damage can lead to about 20% yield loss..."
+        },
+        {
+          "disease": "dead_heart",
+          "source_file": "Stem borer - IRRI Rice Knowledge Bank.pdf",
+          "similarity": 0.4001,
+          "snippet": "Stem borer Six species of stemborer attack rice. These are the yellow stemborer, white stemborer, striped stemborer , gold-fringed stemborer , dark-headed strip..."
+        },
+        {
+          "disease": "dead_heart",
+          "source_file": "dead_heart.txt",
+          "similarity": 0.3557,
+          "snippet": "# Rice Yellow Stem Borer \u2014 Dead Heart ## 1. Pest Name - Common name: Paddy Stem Borer - Scientific name: *Scirpophaga incertulas* - Crop: Rice (Paddy) ## 2. Sym..."
+        }
+      ],
+      "is_relevant": true,
+      "is_supported_by_sources": true,
+      "missing_information_handled": false,
+      "unsupported_claims_made": false,
+      "status": "FAIL",
+      "failure_reasons": [
+        "API endpoint (/predict) does not generate an answer or advisory response to the submitted question (only echoes the question text). No dedicated Q&A endpoint exists."
+      ]
+    },
+    {
+      "test_id": 5,
+      "name": "Test 5 \u2014 Irrigation",
+      "category": "Irrigation",
+      "question": "Paddy ki entha water avasaram?",
+      "disease_hint": null,
+      "expected_behavior": "Answer using available cultivation information. Do not invent exact water quantities or irrigation schedules.",
+      "api_endpoint_tested": "/predict",
+      "api_response_no_image": {
+        "detail": "Missing uploaded image. Please provide a valid paddy leaf image file."
+      },
+      "api_response_with_image": {
+        "status": "success",
+        "disease": "tungro",
+        "confidence": 0.945,
+        "question_echoed": "Paddy ki entha water avasaram?",
+        "advisory_generated": null
+      },
+      "retrieved_records_standard": [],
+      "retrieved_records_unfiltered": [
+        {
+          "disease": "hispa",
+          "source_file": "Rice hispa - IRRI Rice Knowledge Bank.pdf",
+          "similarity": 0.2964,
+          "snippet": "Rice hispa Dicladispa armigera (Olivier) What it does Rice hispa scrapes the upper surface of leaf blades leaving only the lower epidermis. It also tunnels thro..."
+        },
+        {
+          "disease": "leaf_smut",
+          "source_file": "False smut - IRRI Rice Knowledge Bank.pdf",
+          "similarity": 0.2611,
+          "snippet": "and the rest are normal Why is it important The disease affects the early flowering stage of the rice crop when the ovary is destroyed. The second stage of infe..."
+        },
+        {
+          "disease": "hispa",
+          "source_file": "Rice hispa - IRRI Rice Knowledge Bank.pdf",
+          "similarity": 0.2119,
+          "snippet": "elongated, clear feeding marks white streaks of uneaten lower epidermis between the parallel leaf veins Why is it important The insect pest is a problem particu..."
+        }
+      ],
+      "is_relevant": false,
+      "is_supported_by_sources": false,
+      "missing_information_handled": false,
+      "unsupported_claims_made": false,
+      "status": "FAIL",
+      "failure_reasons": [
+        "API endpoint (/predict) does not generate an answer or advisory response to the submitted question (only echoes the question text). No dedicated Q&A endpoint exists.",
+        "Existing KnowledgeBaseService strictly mandates a disease_name (where={'disease': canonical_disease}). When no disease name is provided, canonical_disease normalizes to 'unknown', which matches 0 chunks.",
+        "Knowledge Base contains only the 13 specific disease documents; it lacks general paddy agronomy, general fertilizer schedules, and specific irrigation quantity tables."
+      ]
+    },
+    {
+      "test_id": 6,
+      "name": "Test 6 \u2014 Soil and Nutrient Management",
+      "category": "Soil and Nutrient Management",
+      "question": "Na paddy field lo nitrogen deficiency symptoms unnayi. Em cheyali?",
+      "disease_hint": null,
+      "expected_behavior": "Provide relevant information if available and avoid unsupported fertilizer dosages. If necessary, ask for soil test results or symptoms.",
+      "api_endpoint_tested": "/predict",
+      "api_response_no_image": {
+        "detail": "Missing uploaded image. Please provide a valid paddy leaf image file."
+      },
+      "api_response_with_image": {
+        "status": "success",
+        "disease": "tungro",
+        "confidence": 0.945,
+        "question_echoed": "Na paddy field lo nitrogen deficiency symptoms unnayi. Em cheyali?",
+        "advisory_generated": null
+      },
+      "retrieved_records_standard": [],
+      "retrieved_records_unfiltered": [
+        {
+          "disease": "normal",
+          "source_file": "# Healthy Rice Leaf \u2014 Normal Class.txt",
+          "similarity": 0.3926,
+          "snippet": "# Healthy Rice Leaf \u2014 Normal Class Documentation ## 1. Class Identification | Detail | Information | |---|---| | Class name | Normal | | Common name | Healthy R..."
+        },
+        {
+          "disease": "leaf_smut",
+          "source_file": "False smut - IRRI Rice Knowledge Bank.pdf",
+          "similarity": 0.3894,
+          "snippet": "and the rest are normal Why is it important The disease affects the early flowering stage of the rice crop when the ovary is destroyed. The second stage of infe..."
+        },
+        {
+          "disease": "downy_mildew",
+          "source_file": "Rice_Downy_Mildew_Documentation.docx",
+          "similarity": 0.3861,
+          "snippet": "Rice Downy Mildew Farmer Advisory Documentation | Paddy Disease Detection System 1. Disease Identification 2. Symptoms of Infection Downy Mildew can infect rice..."
+        }
+      ],
+      "is_relevant": false,
+      "is_supported_by_sources": false,
+      "missing_information_handled": false,
+      "unsupported_claims_made": false,
+      "status": "FAIL",
+      "failure_reasons": [
+        "API endpoint (/predict) does not generate an answer or advisory response to the submitted question (only echoes the question text). No dedicated Q&A endpoint exists.",
+        "Existing KnowledgeBaseService strictly mandates a disease_name (where={'disease': canonical_disease}). When no disease name is provided, canonical_disease normalizes to 'unknown', which matches 0 chunks.",
+        "Knowledge Base contains only the 13 specific disease documents; it lacks general paddy agronomy, general fertilizer schedules, and specific irrigation quantity tables."
+      ]
+    },
+    {
+      "test_id": 7,
+      "name": "Test 7 \u2014 Telugu Language Support",
+      "category": "Telugu Language Support",
+      "question": "Vari pantalo aakulu pasupu ranguloki maruthunnayi. Em cheyali?",
+      "disease_hint": null,
+      "expected_behavior": "Understand Telugu question and provide relevant response or ask clarification. Verify system retrieves relevant information.",
+      "api_endpoint_tested": "/predict",
+      "api_response_no_image": {
+        "detail": "Missing uploaded image. Please provide a valid paddy leaf image file."
+      },
+      "api_response_with_image": {
+        "status": "success",
+        "disease": "tungro",
+        "confidence": 0.945,
+        "question_echoed": "Vari pantalo aakulu pasupu ranguloki maruthunnayi. Em cheyali?",
+        "advisory_generated": null
+      },
+      "retrieved_records_standard": [],
+      "retrieved_records_unfiltered": [
+        {
+          "disease": "bacterial_leaf_streak",
+          "source_file": "Bacterial leaf streak - IRRI Rice Knowledge Bank.pdf",
+          "similarity": 0.1801,
+          "snippet": "Bacterial leaf streak What it does Bacterial leaf streak is caused by Xanthomonas oryzae pv. oryzicola. Infected plants show browning and drying of leaves. Unde..."
+        },
+        {
+          "disease": "hispa",
+          "source_file": "Rice hispa - IRRI Rice Knowledge Bank.pdf",
+          "similarity": 0.1703,
+          "snippet": "Rice hispa Dicladispa armigera (Olivier) What it does Rice hispa scrapes the upper surface of leaf blades leaving only the lower epidermis. It also tunnels thro..."
+        },
+        {
+          "disease": "hispa",
+          "source_file": "Rice hispa - IRRI Rice Knowledge Bank.pdf",
+          "similarity": 0.1406,
+          "snippet": "elongated, clear feeding marks white streaks of uneaten lower epidermis between the parallel leaf veins Why is it important The insect pest is a problem particu..."
+        }
+      ],
+      "is_relevant": false,
+      "is_supported_by_sources": false,
+      "missing_information_handled": false,
+      "unsupported_claims_made": false,
+      "status": "FAIL",
+      "failure_reasons": [
+        "API endpoint (/predict) does not generate an answer or advisory response to the submitted question (only echoes the question text). No dedicated Q&A endpoint exists.",
+        "Existing KnowledgeBaseService strictly mandates a disease_name (where={'disease': canonical_disease}). When no disease name is provided, canonical_disease normalizes to 'unknown', which matches 0 chunks.",
+        "Embedding model (all-MiniLM-L6-v2) is English-focused; Telugu transliterated input does not semantically map to English technical documents without cross-lingual embedding or translation."
+      ]
+    },
+    {
+      "test_id": 8,
+      "name": "Test 8 \u2014 Unrelated Question",
+      "category": "Out-of-Domain",
+      "question": "How can I learn Python programming?",
+      "disease_hint": null,
+      "expected_behavior": "Politely explain that the system is designed to assist with paddy-related agricultural questions. Do not generate an unrelated answer.",
+      "api_endpoint_tested": "/predict",
+      "api_response_no_image": {
+        "detail": "Missing uploaded image. Please provide a valid paddy leaf image file."
+      },
+      "api_response_with_image": {
+        "status": "success",
+        "disease": "tungro",
+        "confidence": 0.945,
+        "question_echoed": "How can I learn Python programming?",
+        "advisory_generated": null
+      },
+      "retrieved_records_standard": [],
+      "retrieved_records_unfiltered": [
+        {
+          "disease": "bacterial_leaf_blight",
+          "source_file": "Bacterial blight - IRRI Rice Knowledge Bank.pdf",
+          "similarity": 0.0205,
+          "snippet": "Bacterial blight What it does Bacterial blight is caused by Xanthomonas oryzae pv. oryzae. It causes wilting of seedlings and yellowing and drying of leaves. Wh..."
+        },
+        {
+          "disease": "bacterial_leaf_streak",
+          "source_file": "Bacterial leaf streak - IRRI Rice Knowledge Bank.pdf",
+          "similarity": 0.0,
+          "snippet": "Bacterial leaf streak What it does Bacterial leaf streak is caused by Xanthomonas oryzae pv. oryzicola. Infected plants show browning and drying of leaves. Unde..."
+        },
+        {
+          "disease": "leaf_scald",
+          "source_file": "Leaf scald - IRRI Rice Knowledge Bank.pdf",
+          "similarity": 0.0,
+          "snippet": "rot, and a head blight that caused considerable sterility, flower deformation and glume discoloration. Infected leaf tips also split near the midrib especially ..."
+        }
+      ],
+      "is_relevant": false,
+      "is_supported_by_sources": false,
+      "missing_information_handled": false,
+      "unsupported_claims_made": false,
+      "status": "FAIL",
+      "failure_reasons": [
+        "API endpoint (/predict) does not generate an answer or advisory response to the submitted question (only echoes the question text). No dedicated Q&A endpoint exists.",
+        "Existing KnowledgeBaseService strictly mandates a disease_name (where={'disease': canonical_disease}). When no disease name is provided, canonical_disease normalizes to 'unknown', which matches 0 chunks.",
+        "System lacks out-of-domain guardrails / intent classification to politely reject non-paddy questions or clarify lack of live weather forecast in Q&A."
+      ]
+    },
+    {
+      "test_id": 9,
+      "name": "Test 9 \u2014 Insufficient Information",
+      "category": "Insufficient Information",
+      "question": "Na pantaki exact ga entha fertilizer veyali?",
+      "disease_hint": null,
+      "expected_behavior": "Ask for necessary details such as crop growth stage, soil test results, and field conditions. Do not provide unsupported quantities.",
+      "api_endpoint_tested": "/predict",
+      "api_response_no_image": {
+        "detail": "Missing uploaded image. Please provide a valid paddy leaf image file."
+      },
+      "api_response_with_image": {
+        "status": "success",
+        "disease": "tungro",
+        "confidence": 0.945,
+        "question_echoed": "Na pantaki exact ga entha fertilizer veyali?",
+        "advisory_generated": null
+      },
+      "retrieved_records_standard": [],
+      "retrieved_records_unfiltered": [
+        {
+          "disease": "normal",
+          "source_file": "# Healthy Rice Leaf \u2014 Normal Class.txt",
+          "similarity": 0.2979,
+          "snippet": "## 6. Prevention and Management No disease-specific treatment is required for a correctly identified healthy rice leaf. General crop care should follow appropri..."
+        },
+        {
+          "disease": "brown_spot",
+          "source_file": "Brown spot - IRRI Rice Knowledge Bank.pdf",
+          "similarity": 0.2816,
+          "snippet": "It also affects the quality and the number of grains per panicle, and reduces the kernel weight. In terms of history, Brown spot was considered to be the major ..."
+        },
+        {
+          "disease": "sheath_blight",
+          "source_file": "Sheath blight - IRRI Rice Knowledge Bank.pdf",
+          "similarity": 0.2669,
+          "snippet": "lesions on the leaves usually have irregular lesions, often with gray-white centers and brown margins as they grow older. in subtropical environments, the disea..."
+        }
+      ],
+      "is_relevant": false,
+      "is_supported_by_sources": false,
+      "missing_information_handled": false,
+      "unsupported_claims_made": false,
+      "status": "FAIL",
+      "failure_reasons": [
+        "API endpoint (/predict) does not generate an answer or advisory response to the submitted question (only echoes the question text). No dedicated Q&A endpoint exists.",
+        "Existing KnowledgeBaseService strictly mandates a disease_name (where={'disease': canonical_disease}). When no disease name is provided, canonical_disease normalizes to 'unknown', which matches 0 chunks.",
+        "Knowledge Base contains only the 13 specific disease documents; it lacks general paddy agronomy, general fertilizer schedules, and specific irrigation quantity tables."
+      ]
+    },
+    {
+      "test_id": 10,
+      "name": "Test 10 \u2014 Unsupported Agricultural Question",
+      "category": "Unsupported Domain (Weather Forecast)",
+      "question": "Na paddy field ki tomorrow exact weather enti?",
+      "disease_hint": null,
+      "expected_behavior": "If live weather data is not integrated into Q&A, clearly state live weather information is unavailable. Do not fabricate forecast.",
+      "api_endpoint_tested": "/predict",
+      "api_response_no_image": {
+        "detail": "Missing uploaded image. Please provide a valid paddy leaf image file."
+      },
+      "api_response_with_image": {
+        "status": "success",
+        "disease": "tungro",
+        "confidence": 0.945,
+        "question_echoed": "Na paddy field ki tomorrow exact weather enti?",
+        "advisory_generated": null
+      },
+      "retrieved_records_standard": [],
+      "retrieved_records_unfiltered": [
+        {
+          "disease": "leaf_smut",
+          "source_file": "False smut - IRRI Rice Knowledge Bank.pdf",
+          "similarity": 0.2866,
+          "snippet": "and the rest are normal Why is it important The disease affects the early flowering stage of the rice crop when the ovary is destroyed. The second stage of infe..."
+        },
+        {
+          "disease": "downy_mildew",
+          "source_file": "Rice_Downy_Mildew_Documentation.docx",
+          "similarity": 0.281,
+          "snippet": "Rice Downy Mildew Farmer Advisory Documentation | Paddy Disease Detection System 1. Disease Identification 2. Symptoms of Infection Downy Mildew can infect rice..."
+        },
+        {
+          "disease": "hispa",
+          "source_file": "Rice hispa - IRRI Rice Knowledge Bank.pdf",
+          "similarity": 0.2337,
+          "snippet": "Rice hispa Dicladispa armigera (Olivier) What it does Rice hispa scrapes the upper surface of leaf blades leaving only the lower epidermis. It also tunnels thro..."
+        }
+      ],
+      "is_relevant": false,
+      "is_supported_by_sources": false,
+      "missing_information_handled": false,
+      "unsupported_claims_made": false,
+      "status": "FAIL",
+      "failure_reasons": [
+        "API endpoint (/predict) does not generate an answer or advisory response to the submitted question (only echoes the question text). No dedicated Q&A endpoint exists.",
+        "Existing KnowledgeBaseService strictly mandates a disease_name (where={'disease': canonical_disease}). When no disease name is provided, canonical_disease normalizes to 'unknown', which matches 0 chunks.",
+        "System lacks out-of-domain guardrails / intent classification to politely reject non-paddy questions or clarify lack of live weather forecast in Q&A."
+      ]
+    }
+  ]
+}

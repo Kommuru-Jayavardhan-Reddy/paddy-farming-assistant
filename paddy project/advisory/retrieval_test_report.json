@@ -1,0 +1,375 @@
+{
+  "step": 8,
+  "title": "Searchable Knowledge Base Retrieval Accuracy Evaluation",
+  "total_questions": 20,
+  "correctly_retrieved": 20,
+  "retrieval_accuracy_percentage": 100.0,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "chroma_collection": "paddy_disease_knowledge",
+  "device": "cpu",
+  "test_results": [
+    {
+      "test_id": "Q01",
+      "category": "Disease Symptoms",
+      "disease": "tungro",
+      "question": "What leaf color changes and growth symptoms occur on rice plants infected with tungro disease?",
+      "status": "PASSED",
+      "chunks_retrieved": 3,
+      "matched_keywords": [
+        "yellow",
+        "discoloration",
+        "stunt",
+        "tiller"
+      ],
+      "top_chunk_id": "tungro_tungro_irri_rice_kno_c3",
+      "top_chunk_source": "Tungro - IRRI Rice Knowledge Bank.pdf",
+      "top_chunk_similarity": 0.7979,
+      "retrieved_snippet": "Tungro-infected plants also show symptoms of stunting, delayed flowering which may delay maturity, reduced number of tillers, small and not completely exserted panicles, as well as a higher than normal percentage of sterile panicles or partially filled grains, covered with dark b..."
+    },
+    {
+      "test_id": "Q02",
+      "category": "Disease Symptoms",
+      "disease": "blast",
+      "question": "What do leaf blast lesions look like on paddy leaves and collars?",
+      "status": "PASSED",
+      "chunks_retrieved": 2,
+      "matched_keywords": [
+        "spindle",
+        "lesion",
+        "collar",
+        "halo",
+        "spot"
+      ],
+      "top_chunk_id": "blast_blast_leaf_and_colla_c1",
+      "top_chunk_source": "Blast (leaf and collar) - IRRI Rice Knowledge Bank.pdf",
+      "top_chunk_similarity": 0.7173,
+      "retrieved_snippet": "Blast (leaf and collar) What it does Blast is caused by the fungus Magnaporthe oryzae. It can affect all above ground parts of a rice plant: leaf, collar, node, neck, parts of panicle, and sometimes leaf sheath. Why and where it occurs Blast can occur wherever blast spores are pr..."
+    },
+    {
+      "test_id": "Q03",
+      "category": "Disease Symptoms",
+      "disease": "bacterial_leaf_streak",
+      "question": "How do I recognize bacterial leaf streak lesions compared to narrow brown spot?",
+      "status": "PASSED",
+      "chunks_retrieved": 2,
+      "matched_keywords": [
+        "streak",
+        "translucent",
+        "narrow brown spot",
+        "vein",
+        "ooze"
+      ],
+      "top_chunk_id": "bacterial_leaf_streak_bacterial_leaf_strea_c2",
+      "top_chunk_source": "Bacterial leaf streak - IRRI Rice Knowledge Bank.pdf",
+      "top_chunk_similarity": 0.8191,
+      "retrieved_snippet": "Bacterial leaf streak may be confused with narrow brown spot. To confirm: leaf streak lesions are usually thinner than those of narrow brown spot narrow brown spot lesions are not translucent, nor do they produce bacterial ooze When the advancing part of the streaks are cut and p..."
+    },
+    {
+      "test_id": "Q04",
+      "category": "Disease Symptoms",
+      "disease": "hispa",
+      "question": "What visible feeding damage and streaks do rice hispa insects produce on the leaf blades?",
+      "status": "PASSED",
+      "chunks_retrieved": 2,
+      "matched_keywords": [
+        "scrape",
+        "epidermis",
+        "streak",
+        "tissues"
+      ],
+      "top_chunk_id": "hispa_rice_hispa_irri_rice_c1",
+      "top_chunk_source": "Rice hispa - IRRI Rice Knowledge Bank.pdf",
+      "top_chunk_similarity": 0.7644,
+      "retrieved_snippet": "Rice hispa Dicladispa armigera (Olivier) What it does Rice hispa scrapes the upper surface of leaf blades leaving only the lower epidermis. It also tunnels through the leaf tissues. When damage is severe, plants become less vigorous. Why and where it occurs The presence of grassy..."
+    },
+    {
+      "test_id": "Q05",
+      "category": "Fertilizer Recommendations",
+      "disease": "blast",
+      "question": "What are the nitrogen fertilizer recommendations for blast disease and should calcium silicate be applied?",
+      "status": "PASSED",
+      "chunks_retrieved": 2,
+      "matched_keywords": [
+        "nitrogen",
+        "calcium silicate",
+        "fertilizer",
+        "split"
+      ],
+      "top_chunk_id": "blast_blast_leaf_and_colla_c2",
+      "top_chunk_source": "Blast (leaf and collar) - IRRI Rice Knowledge Bank.pdf",
+      "top_chunk_similarity": 0.5194,
+      "retrieved_snippet": "round, brown in color and have a yellow halo surrounding the lesion. Why is it important Rice blast is one of the most destructive diseases of rice. A leaf blast infection can kill seedlings or plants up to the tillering stage. At later growth stages, a severe leaf blast infectio..."
+    },
+    {
+      "test_id": "Q06",
+      "category": "Fertilizer Recommendations",
+      "disease": "bacterial_leaf_blight",
+      "question": "How does excessive nitrogen fertilizer affect bacterial leaf blight development in paddy?",
+      "status": "PASSED",
+      "chunks_retrieved": 3,
+      "matched_keywords": [
+        "nitrogen",
+        "susceptib"
+      ],
+      "top_chunk_id": "bacterial_leaf_blight_bacterial_blight_irr_c1",
+      "top_chunk_source": "Bacterial blight - IRRI Rice Knowledge Bank.pdf",
+      "top_chunk_similarity": 0.5483,
+      "retrieved_snippet": "Bacterial blight What it does Bacterial blight is caused by Xanthomonas oryzae pv. oryzae. It causes wilting of seedlings and yellowing and drying of leaves. Why and where it occurs The disease is most likely to develop in areas that have weeds and stubbles of infected plants. It..."
+    },
+    {
+      "test_id": "Q07",
+      "category": "Fertilizer Recommendations",
+      "disease": "brown_spot",
+      "question": "What fertilizer and soil nutrient management helps reduce brown spot disease incidence?",
+      "status": "PASSED",
+      "chunks_retrieved": 3,
+      "matched_keywords": [
+        "soil fertility",
+        "fertilizer",
+        "calcium silicate",
+        "nutrient"
+      ],
+      "top_chunk_id": "brown_spot_brown_spot_irri_rice_c3",
+      "top_chunk_source": "Brown spot - IRRI Rice Knowledge Bank.pdf",
+      "top_chunk_similarity": 0.6579,
+      "retrieved_snippet": "It also affects the quality and the number of grains per panicle, and reduces the kernel weight. In terms of history, Brown spot was considered to be the major factor contributing to the Great Bengal Famine in 1943. How to manage Improving soil fertility is the first step in mana..."
+    },
+    {
+      "test_id": "Q08",
+      "category": "Fertilizer Recommendations",
+      "disease": "sheath_blight",
+      "question": "How should farmers manage fertilizer application to avoid increasing sheath blight severity?",
+      "status": "PASSED",
+      "chunks_retrieved": 3,
+      "matched_keywords": [
+        "fertilizer",
+        "nitrogen",
+        "reasonable",
+        "canopy"
+      ],
+      "top_chunk_id": "sheath_blight_sheath_blight_irri_r_c3",
+      "top_chunk_source": "Sheath blight - IRRI Rice Knowledge Bank.pdf",
+      "top_chunk_similarity": 0.626,
+      "retrieved_snippet": "6% in tropical Asia. How to manage There is currently no resistant rice variety available for cultivation. The main management options available to minimize sheath blight include: use a reasonable level of fertilizer adapted to the cropping season. use reasoned density of crop es..."
+    },
+    {
+      "test_id": "Q09",
+      "category": "Disease Management",
+      "disease": "tungro",
+      "question": "What cultural management practices control the spread of tungro disease and its green leafhopper vector?",
+      "status": "PASSED",
+      "chunks_retrieved": 3,
+      "matched_keywords": [
+        "resistant",
+        "leafhopper",
+        "stubble",
+        "plow",
+        "synchron"
+      ],
+      "top_chunk_id": "tungro_tungro_irri_rice_kno_c4",
+      "top_chunk_source": "Tungro - IRRI Rice Knowledge Bank.pdf",
+      "top_chunk_similarity": 0.7374,
+      "retrieved_snippet": "surrounding fields and spread tungro rapidly in very short feeding times. The most practical measures at present, include Grow tungro or leafhopper resistant varieties. This is the most economical means of managing the disease. There are tungro-resistant varieties available for t..."
+    },
+    {
+      "test_id": "Q10",
+      "category": "Disease Management",
+      "disease": "bacterial_leaf_streak",
+      "question": "What seed treatments and field management practices control bacterial leaf streak?",
+      "status": "PASSED",
+      "chunks_retrieved": 2,
+      "matched_keywords": [
+        "hot water",
+        "seed",
+        "copper",
+        "resistant",
+        "drain"
+      ],
+      "top_chunk_id": "bacterial_leaf_streak_bacterial_leaf_strea_c2",
+      "top_chunk_source": "Bacterial leaf streak - IRRI Rice Knowledge Bank.pdf",
+      "top_chunk_similarity": 0.7039,
+      "retrieved_snippet": "Bacterial leaf streak may be confused with narrow brown spot. To confirm: leaf streak lesions are usually thinner than those of narrow brown spot narrow brown spot lesions are not translucent, nor do they produce bacterial ooze When the advancing part of the streaks are cut and p..."
+    },
+    {
+      "test_id": "Q11",
+      "category": "Disease Management",
+      "disease": "leaf_smut",
+      "question": "What water management practices and seed treatments are recommended for false smut control?",
+      "status": "PASSED",
+      "chunks_retrieved": 2,
+      "matched_keywords": [
+        "alternate wetting and drying",
+        "52",
+        "seed",
+        "nitrogen"
+      ],
+      "top_chunk_id": "leaf_smut_false_smut_irri_rice_c1",
+      "top_chunk_source": "False smut - IRRI Rice Knowledge Bank.pdf",
+      "top_chunk_similarity": 0.4072,
+      "retrieved_snippet": "Spore balls are initially orange and turn greenish black when mature False smut What it does False smut causes chalkiness of grains which leads to reduction in grain weight. It also reduces seed germination. Why and where it occurs The disease can occur in areas with high relativ..."
+    },
+    {
+      "test_id": "Q12",
+      "category": "Disease Management",
+      "disease": "hispa",
+      "question": "How can rice hispa infestation be controlled culturally before transplanting seedlings?",
+      "status": "PASSED",
+      "chunks_retrieved": 2,
+      "matched_keywords": [
+        "clip",
+        "shoot",
+        "leaf",
+        "tips"
+      ],
+      "top_chunk_id": "hispa_rice_hispa_irri_rice_c2",
+      "top_chunk_source": "Rice hispa - IRRI Rice Knowledge Bank.pdf",
+      "top_chunk_similarity": 0.6067,
+      "retrieved_snippet": "elongated, clear feeding marks white streaks of uneaten lower epidermis between the parallel leaf veins Why is it important The insect pest is a problem particularly in Bangladesh. Records show that it can infest large areas and causes yield losses of up to 20%. Management princi..."
+    },
+    {
+      "test_id": "Q13",
+      "category": "Prevention",
+      "disease": "bacterial_leaf_blight",
+      "question": "What is the most effective and reliable preventive method against bacterial leaf blight?",
+      "status": "PASSED",
+      "chunks_retrieved": 3,
+      "matched_keywords": [
+        "resistant",
+        "varieties",
+        "efficient",
+        "reliable"
+      ],
+      "top_chunk_id": "bacterial_leaf_blight_bacterial_blight_irr_c3",
+      "top_chunk_source": "Bacterial blight - IRRI Rice Knowledge Bank.pdf",
+      "top_chunk_similarity": 0.7695,
+      "retrieved_snippet": "grains and a high proportion of broken kernels. How to manage Planting resistant varieties has been proven to be the most efficient, most reliable, and cheapest way to control bacterial blight. Other disease control options include: Use balanced amounts of plant nutrients, especi..."
+    },
+    {
+      "test_id": "Q14",
+      "category": "Prevention",
+      "disease": "normal",
+      "question": "What disease-specific treatment, pesticide, or crop care is required for a healthy normal rice leaf?",
+      "status": "PASSED",
+      "chunks_retrieved": 2,
+      "matched_keywords": [
+        "treatment",
+        "crop care",
+        "agricultural",
+        "pesticide"
+      ],
+      "top_chunk_id": "normal_healthy_rice_leaf_no_c2",
+      "top_chunk_source": "# Healthy Rice Leaf \u2014 Normal Class.txt",
+      "top_chunk_similarity": 0.6705,
+      "retrieved_snippet": "## 6. Prevention and Management No disease-specific treatment is required for a correctly identified healthy rice leaf. General crop care should follow appropriate agricultural practices. ## 7. Fertilizer Recommendations The Normal class does not have a specific fertilizer recomm..."
+    },
+    {
+      "test_id": "Q15",
+      "category": "Prevention",
+      "disease": "leaf_scald",
+      "question": "How can farmers prevent leaf scald infection and what weed hosts should be controlled?",
+      "status": "PASSED",
+      "chunks_retrieved": 2,
+      "matched_keywords": [
+        "seed",
+        "weed"
+      ],
+      "top_chunk_id": "leaf_scald_leaf_scald_irri_rice_c2",
+      "top_chunk_source": "Leaf scald - IRRI Rice Knowledge Bank.pdf",
+      "top_chunk_similarity": 0.6829,
+      "retrieved_snippet": "rot, and a head blight that caused considerable sterility, flower deformation and glume discoloration. Infected leaf tips also split near the midrib especially when there are strong winds. Leaf scald can be confused with leaf blight. To confirm scald, visually examine the leaf fo..."
+    },
+    {
+      "test_id": "Q16",
+      "category": "Prevention",
+      "disease": "dead_heart",
+      "question": "How can stem borer egg masses be removed to prevent dead heart damage prior to transplanting?",
+      "status": "PASSED",
+      "chunks_retrieved": 3,
+      "matched_keywords": [
+        "clip",
+        "leaf tips",
+        "seedlings",
+        "egg",
+        "transplant"
+      ],
+      "top_chunk_id": "dead_heart_stem_borer_irri_rice_c2",
+      "top_chunk_source": "Stem borer - IRRI Rice Knowledge Bank.pdf",
+      "top_chunk_similarity": 0.5105,
+      "retrieved_snippet": "The presence of alternate hosts encourages the pink stem borer to develop, multiply and survive during winter or dry season. Unlike other species of stem borers, the pink stem borer lay bare eggs between the leaf sheath and the stem. High nitrogenous field favors population build..."
+    },
+    {
+      "test_id": "Q17",
+      "category": "Treatment & Thresholds",
+      "disease": "dead_heart",
+      "question": "What is the economic threshold level ETL for rice yellow stem borer damage?",
+      "status": "PASSED",
+      "chunks_retrieved": 3,
+      "matched_keywords": [
+        "threshold",
+        "25%",
+        "dead heart",
+        "whitehead",
+        "etl"
+      ],
+      "top_chunk_id": "dead_heart_stem_borer_irri_rice_c3",
+      "top_chunk_source": "Stem borer - IRRI Rice Knowledge Bank.pdf",
+      "top_chunk_similarity": 0.5468,
+      "retrieved_snippet": "Its damage can reduce the number of reproductive tillers. At late infection, plants develop whiteheads. Yellow stemborer damage can lead to about 20% yield loss in early planted rice crops, and 80% in late-planted crops. White stemborer is an important pest in rainfed wetland ric..."
+    },
+    {
+      "test_id": "Q18",
+      "category": "Treatment & Thresholds",
+      "disease": "downy_mildew",
+      "question": "What pathogen causes rice downy mildew and how does it survive and spread in wet conditions?",
+      "status": "PASSED",
+      "chunks_retrieved": 2,
+      "matched_keywords": [
+        "sclerophthora",
+        "oospores",
+        "downy",
+        "temperature"
+      ],
+      "top_chunk_id": "downy_mildew_rice_downy_mildew_do_c1",
+      "top_chunk_source": "Rice_Downy_Mildew_Documentation.docx",
+      "top_chunk_similarity": 0.7829,
+      "retrieved_snippet": "Rice Downy Mildew Farmer Advisory Documentation | Paddy Disease Detection System 1. Disease Identification 2. Symptoms of Infection Downy Mildew can infect rice seedlings, but symptoms generally become more noticeable near the flowering stage. White to yellow spots appear on infe..."
+    },
+    {
+      "test_id": "Q19",
+      "category": "Treatment & Thresholds",
+      "disease": "sheath_blight",
+      "question": "What fungal structures initiate sheath blight infection and how does Rhizoctonia solani survive?",
+      "status": "PASSED",
+      "chunks_retrieved": 3,
+      "matched_keywords": [
+        "sclerotia",
+        "rhizoctonia",
+        "soil",
+        "water"
+      ],
+      "top_chunk_id": "sheath_blight_sheath_blight_irri_r_c1",
+      "top_chunk_source": "Sheath blight - IRRI Rice Knowledge Bank.pdf",
+      "top_chunk_similarity": 0.5859,
+      "retrieved_snippet": "Sheath blight What it does Sheath blight is a fungal disease caused by Rhizoctonia solani. Infected leaves senesce or dry out and die more rapidly, young tillers can also be destroyed. As a result, the leaf area of the canopy can significantly be reduced by the disease. This redu..."
+    },
+    {
+      "test_id": "Q20",
+      "category": "Treatment & Thresholds",
+      "disease": "brown_spot",
+      "question": "What seed treatments and fungicide dips are recommended to treat brown spot infected seeds?",
+      "status": "PASSED",
+      "chunks_retrieved": 3,
+      "matched_keywords": [
+        "seed",
+        "treatment",
+        "fungicide",
+        "hot water",
+        "soak"
+      ],
+      "top_chunk_id": "brown_spot_brown_spot_irri_rice_c3",
+      "top_chunk_source": "Brown spot - IRRI Rice Knowledge Bank.pdf",
+      "top_chunk_similarity": 0.5727,
+      "retrieved_snippet": "It also affects the quality and the number of grains per panicle, and reduces the kernel weight. In terms of history, Brown spot was considered to be the major factor contributing to the Great Bengal Famine in 1943. How to manage Improving soil fertility is the first step in mana..."
+    }
+  ]
+}

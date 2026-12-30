@@ -1,0 +1,405 @@
+[
+  {
+    "id": 1,
+    "category_id": 1,
+    "category_name": "General Paddy Cultivation",
+    "question": "What are the important GAP practices for paddy cultivation?",
+    "request_payload": {
+      "question": "What are the important GAP practices for paddy cultivation?"
+    },
+    "http_status": 200,
+    "elapsed_ms": 973.3,
+    "response": {
+      "status": "success",
+      "category": "general_rag_retrieval",
+      "question": "What are the important GAP practices for paddy cultivation?",
+      "answer": "Based on the official Paddy_Crop_Growth_and_Best_Management_Practices.txt (crop_growth):\n\n# Paddy (Rice) Crop Growth and Good Agricultural Practices (GAP) ## Document Information - **Document Title**: Good Agricultural Practices for Maximizing Paddy Crop Growth, Vigour, and Yield Potential - **Authoritative Source**: International Rice Research Institute (IRRI) & ICAR - Indian Institute of Rice Research (ICAR-IIRR) - **Institutional Authority**: IRRI Crop & Environmental Sciences Divis...\n\nFor field-specific application, calibrate recommendations with your local agricultural extension service.",
+      "retrieved_sources": [
+        "Paddy_Water_Management_and_Irrigation.txt (irrigation)",
+        "Paddy_Crop_Growth_and_Best_Management_Practices.txt (crop_growth)",
+        "Sheath blight - IRRI Rice Knowledge Bank.pdf (sheath_blight)"
+      ],
+      "top_similarity": 0.6693,
+      "is_grounded": true,
+      "disclaimer": "Information provided is grounded in verified IRRI and ICAR agricultural publications."
+    }
+  },
+  {
+    "id": 2,
+    "category_id": 1,
+    "category_name": "General Paddy Cultivation",
+    "question": "How can I improve paddy yield during the growing season?",
+    "request_payload": {
+      "question": "How can I improve paddy yield during the growing season?"
+    },
+    "http_status": 200,
+    "elapsed_ms": 37.2,
+    "response": {
+      "status": "success",
+      "category": "general_rag_retrieval",
+      "question": "How can I improve paddy yield during the growing season?",
+      "answer": "Based on the official Paddy_Crop_Growth_and_Best_Management_Practices.txt (crop_growth):\n\n# Paddy (Rice) Crop Growth and Good Agricultural Practices (GAP) ## Document Information - **Document Title**: Good Agricultural Practices for Maximizing Paddy Crop Growth, Vigour, and Yield Potential - **Authoritative Source**: International Rice Research Institute (IRRI) & ICAR - Indian Institute of Rice Research (ICAR-IIRR) - **Institutional Authority**: IRRI Crop & Environmental Sciences Divis...\n\nFor field-specific application, calibrate recommendations with your local agricultural extension service.",
+      "retrieved_sources": [
+        "Paddy_Water_Management_and_Irrigation.txt (irrigation)",
+        "Paddy_Crop_Growth_and_Best_Management_Practices.txt (crop_growth)",
+        "General_Paddy_Fertilizer_Schedule.txt (general_cultivation)"
+      ],
+      "top_similarity": 0.6623,
+      "is_grounded": true,
+      "disclaimer": "Information provided is grounded in verified IRRI and ICAR agricultural publications."
+    }
+  },
+  {
+    "id": 3,
+    "category_id": 1,
+    "category_name": "General Paddy Cultivation",
+    "question": "What are the common problems farmers face during paddy cultivation?",
+    "request_payload": {
+      "question": "What are the common problems farmers face during paddy cultivation?"
+    },
+    "http_status": 200,
+    "elapsed_ms": 23.3,
+    "response": {
+      "status": "success",
+      "category": "general_rag_retrieval",
+      "question": "What are the common problems farmers face during paddy cultivation?",
+      "answer": "Based on the official Paddy_Crop_Growth_and_Best_Management_Practices.txt (crop_growth):\n\n# Paddy (Rice) Crop Growth and Good Agricultural Practices (GAP) ## Document Information - **Document Title**: Good Agricultural Practices for Maximizing Paddy Crop Growth, Vigour, and Yield Potential - **Authoritative Source**: International Rice Research Institute (IRRI) & ICAR - Indian Institute of Rice Research (ICAR-IIRR) - **Institutional Authority**: IRRI Crop & Environmental Sciences Divis...\n\nFor field-specific application, calibrate recommendations with your local agricultural extension service.",
+      "retrieved_sources": [
+        "False smut - IRRI Rice Knowledge Bank.pdf (false_smut)",
+        "False smut - IRRI Rice Knowledge Bank.pdf (leaf_smut)",
+        "Paddy_Crop_Growth_and_Best_Management_Practices.txt (crop_growth)"
+      ],
+      "top_similarity": 0.5646,
+      "is_grounded": true,
+      "disclaimer": "Information provided is grounded in verified IRRI and ICAR agricultural publications."
+    }
+  },
+  {
+    "id": 4,
+    "category_id": 2,
+    "category_name": "Disease Management",
+    "question": "What are the symptoms and management practices for rice blast disease?",
+    "request_payload": {
+      "question": "What are the symptoms and management practices for rice blast disease?"
+    },
+    "http_status": 200,
+    "elapsed_ms": 26.3,
+    "response": {
+      "status": "success",
+      "category": "general_rag_retrieval",
+      "question": "What are the symptoms and management practices for rice blast disease?",
+      "answer": "Based on the official Blast (leaf and collar) - IRRI Rice Knowledge Bank.pdf (blast):\n\nBlast (leaf and collar) What it does Blast is caused by the fungus Magnaporthe oryzae. It can affect all above ground parts of a rice plant: leaf, collar, node, neck, parts of panicle, and sometimes leaf sheath. Why and where it occurs Blast can occur wherever blast spores are present. It occurs in areas with low soil moisture, frequent and prolonged periods of rain shower, and cool temperature in...\n\nFor field-specific application, calibrate recommendations with your local agricultural extension service.",
+      "retrieved_sources": [
+        "Blast (leaf and collar) - IRRI Rice Knowledge Bank.pdf (blast)"
+      ],
+      "top_similarity": 0.6803,
+      "is_grounded": true,
+      "disclaimer": "Information provided is grounded in verified IRRI and ICAR agricultural publications."
+    }
+  },
+  {
+    "id": 5,
+    "category_id": 2,
+    "category_name": "Disease Management",
+    "question": "How can I identify bacterial leaf blight in paddy?",
+    "request_payload": {
+      "question": "How can I identify bacterial leaf blight in paddy?"
+    },
+    "http_status": 200,
+    "elapsed_ms": 23.1,
+    "response": {
+      "status": "success",
+      "category": "general_rag_retrieval",
+      "question": "How can I identify bacterial leaf blight in paddy?",
+      "answer": "Based on the official Bacterial blight - IRRI Rice Knowledge Bank.pdf (bacterial_leaf_blight):\n\nLesions caused by bacterial blight Check for lesions: On older plants, lesions usually develop as water-soaked to yellow-orange stripes on leaf blades or leaf tips or on mechanically injured parts of leaves. Lesions have a wavy margin and progress toward the leaf base. On young lesions, bacterial ooze resembling a milky dew drop can be observed early in the morning. The bacterial ooze later on dri...\n\nFor field-specific application, calibrate recommendations with your local agricultural extension service.",
+      "retrieved_sources": [
+        "Bacterial blight - IRRI Rice Knowledge Bank.pdf (bacterial_leaf_blight)",
+        "Sheath blight - IRRI Rice Knowledge Bank.pdf (sheath_blight)"
+      ],
+      "top_similarity": 0.6704,
+      "is_grounded": true,
+      "disclaimer": "Information provided is grounded in verified IRRI and ICAR agricultural publications."
+    }
+  },
+  {
+    "id": 6,
+    "category_id": 2,
+    "category_name": "Disease Management",
+    "question": "What should I do if brown spots appear on my paddy leaves?",
+    "request_payload": {
+      "question": "What should I do if brown spots appear on my paddy leaves?"
+    },
+    "http_status": 200,
+    "elapsed_ms": 4.0,
+    "response": {
+      "status": "success",
+      "category": "symptom_disambiguation",
+      "question": "What should I do if brown spots appear on my paddy leaves?",
+      "answer": "Brown spots on paddy leaves can be caused by multiple distinct issues:\n\n1. **Brown Spot Disease (*Bipolaris oryzae*)**:\n   • Symptoms: Small, circular to oval spots with a light brown center and dark brown to purplish border, often with a yellow halo.\n   • Predisposing factors: Poor soil fertility (potassium or manganese deficiency) or moisture stress.\n   • Management: Correct soil nutrient deficiencies (especially potassium), apply calcium silicate slag in silicon-deficient soils, treat seeds with hot water (53–54°C) or fungicides before planting, and consult local extension if foliar treatments are needed.\n\n2. **Leaf Blast (*Magnaporthe oryzae*)**:\n   • Symptoms: Spots are typically **spindle-shaped** (eye-shaped or diamond-shaped) with gray-white centers and brown margins.\n   • Predisposing factors: Excessive nitrogen fertilization and high relative humidity.\n\n3. **Bacterial Leaf Blight / Streak**:\n   • Produces elongated stripes or translucent streaks along leaf veins rather than circular spots.\n\n**Recommended Action**: Please check the shape of the lesions (spindle-shaped vs. circular oval). You can also upload a clear photo of the infected leaf to the **Disease Detection** tab for an automated computer vision diagnosis.",
+      "retrieved_sources": [
+        "Brown spot - IRRI Rice Knowledge Bank.pdf",
+        "Blast (leaf and collar) - IRRI Rice Knowledge Bank.pdf"
+      ],
+      "is_grounded": true
+    }
+  },
+  {
+    "id": 7,
+    "category_id": 2,
+    "category_name": "Disease Management",
+    "question": "What is the difference between Leaf Smut and False Smut in rice?",
+    "request_payload": {
+      "question": "What is the difference between Leaf Smut and False Smut in rice?"
+    },
+    "http_status": 200,
+    "elapsed_ms": 4.0,
+    "response": {
+      "status": "unverified",
+      "category": "unverified_knowledge",
+      "question": "What is the difference between Leaf Smut and False Smut in rice?",
+      "answer": "The available agricultural source documents in this project do not contain verified management guidelines for Leaf Smut (Entyloma oryzae). Leaf Smut is a foliar fungal disease that causes small, angular black spots on leaf blades and is distinct from False Smut (Ustilaginoidea virens), which affects grains and panicles. To prevent crop injury, unverified chemical treatments are not provided. Please consult a qualified agricultural extension officer (AEO/KVK) for field inspection and verified local guidance.",
+      "retrieved_sources": [],
+      "is_grounded": false,
+      "disclaimer": "Verified management guidance for Leaf Smut is unavailable in the project source documents."
+    }
+  },
+  {
+    "id": 8,
+    "category_id": 3,
+    "category_name": "Fertilizer and Nutrient Management",
+    "question": "What is the general fertilizer schedule for paddy per hectare?",
+    "request_payload": {
+      "question": "What is the general fertilizer schedule for paddy per hectare?"
+    },
+    "http_status": 200,
+    "elapsed_ms": 43.2,
+    "response": {
+      "status": "success",
+      "category": "general_fertilizer_schedule",
+      "question": "What is the general fertilizer schedule for paddy per hectare?",
+      "answer": "Standard Paddy Fertilizer Schedule (ICAR-IIRR Baseline Reference for 100–120 kg N, 50–60 kg P2O5, 40–50 kg K2O/ha):\n\n1. **Basal Application (At Transplanting / Final Puddling)**:\n   • 100% of recommended Phosphorus (P2O5)\n   • 50% of recommended Potassium (K2O)\n   • 25% to 33% of recommended Nitrogen (N)\n   • 25 kg/ha Zinc Sulfate (ZnSO4) if soil is zinc-deficient (apply separately from DAP).\n\n2. **Active Tillering Stage (20 to 25 Days After Transplanting - DAT)**:\n   • 33% to 50% of recommended Nitrogen (N) top-dressed as urea.\n   • Drain standing water to a thin film before application; re-flood after 24 hours.\n\n3. **Panicle Initiation Stage (40 to 45 DAT)**:\n   • Remaining 25% Nitrogen (N)\n   • Remaining 50% Potassium (K2O) to promote grain filling and prevent lodging.\n\n**Important Caveat**: This schedule is an indicative research benchmark from ICAR-IIRR for high-yielding varieties. Fertilizer requirements are NOT universal and vary with geographic location, soil fertility, variety duration, and season. Farmers must follow Site-Specific Nutrient Management (SSNM) based on a Soil Health Card (soil test report) or consult their local Krishi Vigyan Kendra (KVK) / State Agricultural University extension service for tailored field dosages.",
+      "retrieved_sources": [
+        "Paddy_Water_Management_and_Irrigation.txt (irrigation)",
+        "Paddy_Crop_Growth_and_Best_Management_Practices.txt (crop_growth)",
+        "General_Paddy_Fertilizer_Schedule.txt (general_cultivation)"
+      ],
+      "top_similarity": 0.6425,
+      "is_grounded": true,
+      "disclaimer": "Information provided is grounded in verified IRRI and ICAR agricultural publications."
+    }
+  },
+  {
+    "id": 9,
+    "category_id": 3,
+    "category_name": "Fertilizer and Nutrient Management",
+    "question": "Which nutrients are important for healthy paddy growth?",
+    "request_payload": {
+      "question": "Which nutrients are important for healthy paddy growth?"
+    },
+    "http_status": 200,
+    "elapsed_ms": 25.7,
+    "response": {
+      "status": "success",
+      "category": "general_rag_retrieval",
+      "question": "Which nutrients are important for healthy paddy growth?",
+      "answer": "Based on the official Paddy_Crop_Growth_and_Best_Management_Practices.txt (crop_growth):\n\n# Paddy (Rice) Crop Growth and Good Agricultural Practices (GAP) ## Document Information - **Document Title**: Good Agricultural Practices for Maximizing Paddy Crop Growth, Vigour, and Yield Potential - **Authoritative Source**: International Rice Research Institute (IRRI) & ICAR - Indian Institute of Rice Research (ICAR-IIRR) - **Institutional Authority**: IRRI Crop & Environmental Sciences Divis...\n\nFor field-specific application, calibrate recommendations with your local agricultural extension service.",
+      "retrieved_sources": [
+        "Paddy_Water_Management_and_Irrigation.txt (irrigation)",
+        "Paddy_Crop_Growth_and_Best_Management_Practices.txt (crop_growth)",
+        "General_Paddy_Fertilizer_Schedule.txt (general_cultivation)"
+      ],
+      "top_similarity": 0.5688,
+      "is_grounded": true,
+      "disclaimer": "Information provided is grounded in verified IRRI and ICAR agricultural publications."
+    }
+  },
+  {
+    "id": 10,
+    "category_id": 3,
+    "category_name": "Fertilizer and Nutrient Management",
+    "question": "What should I do if my paddy plants show nitrogen deficiency?",
+    "request_payload": {
+      "question": "What should I do if my paddy plants show nitrogen deficiency?"
+    },
+    "http_status": 200,
+    "elapsed_ms": 41.6,
+    "response": {
+      "status": "success",
+      "category": "nutrient_deficiency",
+      "question": "What should I do if my paddy plants show nitrogen deficiency?",
+      "answer": "Nitrogen (N) Deficiency Management in Rice (IRRI RKB Guidelines):\n\n• **Symptoms**: Older (lower) leaves turn uniformly pale green to yellow starting from the tip backwards along the midrib. Whole plant is stunted with thin stems and severely reduced tillering.\n\n• **Immediate In-Season Correction**:\n  1. Top-dress **20 to 25 kg N per hectare** (approx. 45 to 55 kg Urea/ha) if the crop is at active tillering or panicle initiation.\n  2. For rapid emergency recovery, apply a **foliar spray of 1% to 2% urea solution** (10–20 g urea per liter of water) during early morning or late evening.\n\n• **Prevention**: Base fertilization on soil test recommendations or Leaf Color Chart (LCC), and apply nitrogen in 3 split doses.",
+      "retrieved_sources": [
+        "Paddy_Nutrient_Deficiency_Management.txt (nutrient_deficiency)",
+        "General_Paddy_Fertilizer_Schedule.txt (general_cultivation)"
+      ],
+      "top_similarity": 0.5976,
+      "is_grounded": true,
+      "disclaimer": "Information provided is grounded in verified IRRI and ICAR agricultural publications."
+    }
+  },
+  {
+    "id": 11,
+    "category_id": 3,
+    "category_name": "Fertilizer and Nutrient Management",
+    "question": "How much fertilizer should I apply per acre for paddy cultivation?",
+    "request_payload": {
+      "question": "How much fertilizer should I apply per acre for paddy cultivation?"
+    },
+    "http_status": 200,
+    "elapsed_ms": 4.0,
+    "response": {
+      "status": "success",
+      "category": "insufficient_information",
+      "question": "How much fertilizer should I apply per acre for paddy cultivation?",
+      "answer": "To determine the exact fertilizer quantity for your field, additional details are required. Fertilizer dosage depends heavily on:\n1. Field size / acreage (hectares or acres).\n2. Rice variety duration (short, medium, or long duration; hybrid vs. inbred).\n3. Current crop growth stage (basal, active tillering, or panicle initiation).\n4. Recent soil test results for available Nitrogen, Phosphorus, Potassium, and Zinc.\n\nAs a general standard for high-yielding varieties, the recommended framework is 100–120 kg N, 50–60 kg P2O5, and 40–50 kg K2O per hectare, applied in 3 splits. Please provide your crop's current stage and acreage to receive more specific guidance.",
+      "retrieved_sources": [
+        "General_Paddy_Fertilizer_Schedule.txt (ICAR-IIRR / IRRI Rice Knowledge Bank)"
+      ],
+      "is_grounded": true,
+      "disclaimer": "Blanket chemical dosages are avoided to protect soil health and crop safety."
+    }
+  },
+  {
+    "id": 12,
+    "category_id": 4,
+    "category_name": "Irrigation and Water Management",
+    "question": "How much water is required for paddy cultivation?",
+    "request_payload": {
+      "question": "How much water is required for paddy cultivation?"
+    },
+    "http_status": 200,
+    "elapsed_ms": 38.4,
+    "response": {
+      "status": "success",
+      "category": "water_management",
+      "question": "How much water is required for paddy cultivation?",
+      "answer": "Paddy Crop Water Requirements and Irrigation Management (IRRI & ICAR-NRRI Guidelines):\n\n• **Total Water Requirement**: A lowland transplanted rice crop requires approximately **1,200 mm to 1,400 mm** of water across its entire life cycle (including puddling, evapotranspiration, and percolation).\n\n• **Stage-Wise Guidelines**:\n  1. **Transplanting to 7 DAT**: Keep shallow water of **2–3 cm** to prevent seedling shock and assist root establishment.\n  2. **Active Tillering (8–35 DAT)**: Maintain shallow water of **2–5 cm** to promote tiller growth and suppress weeds.\n  3. **Alternate Wetting and Drying (AWD)**: Allow water to recede to 15 cm below soil surface before re-irrigating to 5 cm depth. This saves 15–30% water without reducing yield.\n  4. **Flowering and Heading**: Keep continuous shallow standing water (3–5 cm). **Zero moisture stress** is permitted at flowering, as drought causes empty grains.\n  5. **Terminal Drainage**: Drain the field completely **10 to 14 days before harvest** for uniform ripening.",
+      "retrieved_sources": [
+        "Paddy_Water_Management_and_Irrigation.txt (irrigation)",
+        "Paddy_Crop_Growth_and_Best_Management_Practices.txt (crop_growth)",
+        "General_Paddy_Fertilizer_Schedule.txt (general_cultivation)"
+      ],
+      "top_similarity": 0.7335,
+      "is_grounded": true,
+      "disclaimer": "Information provided is grounded in verified IRRI and ICAR agricultural publications."
+    }
+  },
+  {
+    "id": 13,
+    "category_id": 4,
+    "category_name": "Irrigation and Water Management",
+    "question": "What is Alternate Wetting and Drying (AWD) irrigation?",
+    "request_payload": {
+      "question": "What is Alternate Wetting and Drying (AWD) irrigation?"
+    },
+    "http_status": 200,
+    "elapsed_ms": 25.4,
+    "response": {
+      "status": "success",
+      "category": "general_rag_retrieval",
+      "question": "What is Alternate Wetting and Drying (AWD) irrigation?",
+      "answer": "Based on the official Paddy_Water_Management_and_Irrigation.txt (irrigation):\n\n- Avoid deep flooding (>5 cm) immediately after transplanting, as it drowns young seedlings and delays tiller emergence. ### B. Vegetative Stage / Active Tillering (8 to 35 DAT) - Maintain a shallow water depth of **2 cm to 5 cm**. - Shallow water promotes tillering, facilitates effective nutrient uptake, and suppresses broadleaf weed growth. ### C. Alternate Wetting and Drying (AWD) Practice - **...\n\nFor field-specific application, calibrate recommendations with your local agricultural extension service.",
+      "retrieved_sources": [
+        "Paddy_Water_Management_and_Irrigation.txt (irrigation)"
+      ],
+      "top_similarity": 0.5508,
+      "is_grounded": true,
+      "disclaimer": "Information provided is grounded in verified IRRI and ICAR agricultural publications."
+    }
+  },
+  {
+    "id": 14,
+    "category_id": 4,
+    "category_name": "Irrigation and Water Management",
+    "question": "How can I manage water efficiently during the paddy growing season?",
+    "request_payload": {
+      "question": "How can I manage water efficiently during the paddy growing season?"
+    },
+    "http_status": 200,
+    "elapsed_ms": 45.8,
+    "response": {
+      "status": "success",
+      "category": "general_rag_retrieval",
+      "question": "How can I manage water efficiently during the paddy growing season?",
+      "answer": "Based on the official Paddy_Water_Management_and_Irrigation.txt (irrigation):\n\n# Paddy (Rice) Water Management, Irrigation Requirements, and AWD Practices ## Document Information - **Document Title**: Water Management in Lowland Rice: Total Water Requirement, Critical Irrigation Stages, and Alternate Wetting and Drying (AWD) - **Authoritative Source**: International Rice Research Institute (IRRI) & ICAR - National Rice Research Institute (ICAR-NRRI) - **Institutional Authori...\n\nFor field-specific application, calibrate recommendations with your local agricultural extension service.",
+      "retrieved_sources": [
+        "Paddy_Water_Management_and_Irrigation.txt (irrigation)",
+        "Paddy_Crop_Growth_and_Best_Management_Practices.txt (crop_growth)"
+      ],
+      "top_similarity": 0.5966,
+      "is_grounded": true,
+      "disclaimer": "Information provided is grounded in verified IRRI and ICAR agricultural publications."
+    }
+  },
+  {
+    "id": 15,
+    "category_id": 5,
+    "category_name": "Pest Management",
+    "question": "How can I control stem borer in paddy?",
+    "request_payload": {
+      "question": "How can I control stem borer in paddy?"
+    },
+    "http_status": 200,
+    "elapsed_ms": 28.3,
+    "response": {
+      "status": "success",
+      "category": "pest_management",
+      "question": "How can I control stem borer in paddy?",
+      "answer": "Integrated Management for Rice Yellow Stem Borer (*Scirpophaga incertulas*) (IRRI Guidelines):\n\n• **Seedling Leaf Tip Clipping**: Cut seedling leaf-tops before transplanting to destroy stem borer egg masses laid near the leaf tips.\n• **Pheromone Traps**: Install 5–8 pheromone traps per hectare for monitoring and mass trapping male moths.\n• **Biological Control**: Conserve natural egg parasitoids (*Trichogramma*, *Braconid*, and *Eulophid* wasps) and predatory spiders/beetles.\n• **Water & Cultural Management**: Raise irrigation water levels periodically to submerge eggs deposited on lower stems; harvest at ground level and plow/flood stubble.\n• **Chemical Insecticides**: The IRRI Rice Knowledge Bank source does not specify synthetic chemical insecticides, emphasizing cultural practices and biological parasitoids instead. If stem borer damage exceeds local economic threshold levels, consult your local Krishi Vigyan Kendra (KVK) or State Agricultural Department for approved, locally registered insecticide options.",
+      "retrieved_sources": [
+        "Stem borer - IRRI Rice Knowledge Bank.pdf (dead_heart)"
+      ],
+      "top_similarity": 0.6573,
+      "is_grounded": true,
+      "disclaimer": "Information provided is grounded in verified IRRI and ICAR agricultural publications."
+    }
+  },
+  {
+    "id": 16,
+    "category_id": 5,
+    "category_name": "Pest Management",
+    "question": "What are the symptoms of rice hispa infestation?",
+    "request_payload": {
+      "question": "What are the symptoms of rice hispa infestation?"
+    },
+    "http_status": 200,
+    "elapsed_ms": 24.5,
+    "response": {
+      "status": "success",
+      "category": "general_rag_retrieval",
+      "question": "What are the symptoms of rice hispa infestation?",
+      "answer": "Based on the official Rice hispa - IRRI Rice Knowledge Bank.pdf (hispa):\n\nRice hispa Dicladispa armigera (Olivier) What it does Rice hispa scrapes the upper surface of leaf blades leaving only the lower epidermis. It also tunnels through the leaf tissues. When damage is severe, plants become less vigorous. Why and where it occurs The presence of grassy weeds in and near rice fields as alternate hosts harbor and encourage the pest to develop. Heavily fertilized field als...\n\nFor field-specific application, calibrate recommendations with your local agricultural extension service.",
+      "retrieved_sources": [
+        "Rice hispa - IRRI Rice Knowledge Bank.pdf (hispa)"
+      ],
+      "top_similarity": 0.7192,
+      "is_grounded": true,
+      "disclaimer": "Information provided is grounded in verified IRRI and ICAR agricultural publications."
+    }
+  },
+  {
+    "id": 17,
+    "category_id": 5,
+    "category_name": "Pest Management",
+    "question": "What are the common pests that affect paddy crops?",
+    "request_payload": {
+      "question": "What are the common pests that affect paddy crops?"
+    },
+    "http_status": 200,
+    "elapsed_ms": 29.9,
+    "response": {
+      "status": "success",
+      "category": "general_rag_retrieval",
+      "question": "What are the common pests that affect paddy crops?",
+      "answer": "Based on the official Rice hispa - IRRI Rice Knowledge Bank.pdf (hispa):\n\nelongated, clear feeding marks white streaks of uneaten lower epidermis between the parallel leaf veins Why is it important The insect pest is a problem particularly in Bangladesh. Records show that it can infest large areas and causes yield losses of up to 20%. Management principles A cultural control method that is recommended for the rice hispa is to avoid over fertilizing the field. Close plan...\n\nFor field-specific application, calibrate recommendations with your local agricultural extension service.",
+      "retrieved_sources": [
+        "Rice hispa - IRRI Rice Knowledge Bank.pdf (hispa)",
+        "Rice_Downy_Mildew_Documentation.docx (downy_mildew)",
+        "Stem borer - IRRI Rice Knowledge Bank.pdf (dead_heart)"
+      ],
+      "top_similarity": 0.513,
+      "is_grounded": true,
+      "disclaimer": "Information provided is grounded in verified IRRI and ICAR agricultural publications."
+    }
+  }
+]
